@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-10-31",
+  "source": "https://www.chaosium.com/blog/",
+  "note": "Chaosium 官方博客快照（宿主 web 服务抓取的真实条目），当实时抓取被 Cloudflare 拦截时作为降级数据。",
+  "items": [
+    {
+      "title": "Chaosium to release Folklorists, a new roleplaying game in mid-2027",
+      "url": "https://www.chaosium.com/blogchaosium-to-release-folklorists-a-new-roleplaying-game-in-mid2027/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-31",
+      "summary": "在 Chaosium Con EU（格但斯克）公布新 TRPG《Folklorists》：1860 年代调查员揭开民间传说与神话背后的黑暗真相，预计 2027 年中发行。"
+    },
+    {
+      "title": "Chaosium to release Bayeux Tapestry-themed TTRPG at The British Museum on Dec 4th, 2026",
+      "url": "https://www.chaosium.com/blogchaosium-to-release-bayeux-tapestrythemed-ttrpg-at-the-british-museum-on-dec-4th-2026/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-30",
+      "summary": "以大英博物馆《贝叶挂毯》为主题的 TRPG，2026 年 12 月 4 日在大英博物馆发布。"
+    },
+    {
+      "title": "We've added the Credo Rulebook to Itch.io as a free download",
+      "url": "https://www.chaosium.com/blogweve-added-the-credo-rulebook-to-itchio-as-a-free-download/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-29",
+      "summary": "1993 年的《Credo: The Game of Duelling Dogmas》新版规则书已免费上架 itch.io。"
+    },
+    {
+      "title": "Two Mythos Masterpieces out now for Halloween: The Keeper Companion and The Encyclopedia Cthuliana",
+      "url": "https://www.chaosium.com/blogtwo-mythos-masterpieces-out-now-for-halloween-the-keeper-companion-and-the-encyclopedia-cthuliana/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-28",
+      "summary": "万圣节双新书：《The Keeper Companion》（规则选项 + 3 个模组）与《The Encyclopedia Cthuliana》。"
+    },
+    {
+      "title": "Get your badge for Chaosium Con UK 2027 (May 27th-30th 2027)",
+      "url": "https://www.chaosium.com/blogget-your-badge-for-chaosium-con-uk-2027-may-27th30th-2027/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-27",
+      "summary": "Chaosium Con UK 2027（5 月 27-30 日，Cranfield）门票开售，Tabletop Events 上可购。"
+    },
+    {
+      "title": "Chaosium Community Corner Interviews with Bridgett: Ashley May King",
+      "url": "https://www.chaosium.com/blogchaosium-community-corner-interviews-with-bridgett-ashley-may-king/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-26",
+      "summary": "社区经理 Bridgett Jeffries 采访 DriveThruRPG 社区内容创作者 Ashley May King。"
+    },
+    {
+      "title": "Significant Streams #18: The God Learners",
+      "url": "https://www.chaosium.com/blogsignificant-streams-18-the-god-learners/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-25",
+      "summary": "Chaosium 推荐的实况频道：关于 Glorantha 世界的播客 The God Learners。"
+    },
+    {
+      "title": "Metal Milestones #2 – celebrating significant sales by our community creators at DriveThruRPG",
+      "url": "https://www.chaosium.com/blogmetal-milestones-2-celebrating-significant-sales-by-our-community-creators-at-drivethrurpg/",
+      "author": "Michael O'Brien",
+      "date": "2026-10-24",
+      "summary": "庆祝 DriveThruRPG 上 Chaosium 社区内容计划（Miskatonic Repository 等）创作者的重要销量里程碑。"
+    }
+  ]
+}

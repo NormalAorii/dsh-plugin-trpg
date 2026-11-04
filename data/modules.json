@@ -1,0 +1,924 @@
+{
+  "updatedAt": "2026-10-31",
+  "note": "推荐目录，优先收录中文社区最常跑、且发行商官网可核实的官方模组。价格与产品信息核对于 2026-10-31（Chaosium 官网、Chaosium 官方 CoC Wiki、Paizo、D&D Beyond、R. Talsorian 商店）。Chaosium 与 DriveThruRPG 对脚本访问有 Cloudflare 拦截，个别条目链接指向官网产品页或产品总览页；标价会随地区/促销变化。中文原创与社区模组（骰子国度、TROW 上的作品）未能逐条核实首发与授权信息，故未收录，避免编造；如需请在 dicecho（https://www.dicecho.com/scenario）站内检索。",
+  "modules": [
+    {
+      "id": "coc-haunting",
+      "titleZh": "鬼屋",
+      "titleEn": "The Haunting",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "入门模组",
+      "players": "1-4（推荐3）",
+      "duration": "1次团（2-3小时）",
+      "difficulty": "新手友好",
+      "free": true,
+      "price": "免费（收录于官方快速入门规则）",
+      "url": "https://www.chaosium.com/call-of-cthulhu-keeper-rulebook-hardcover/",
+      "source": "《守秘人规则书》附赠剧本；亦收录于官方免费快速入门规则",
+      "aliases": [
+        "The Haunting",
+        "闹鬼之屋",
+        "波士顿鬼屋"
+      ],
+      "tags": [
+        "克苏鲁",
+        "调查",
+        "鬼屋",
+        "入门",
+        "免费"
+      ],
+      "summary": "COC 最经典的入门剧本：去波士顿一栋没人敢住的旧宅查闹鬼，越查越发现屋子里的东西不是鬼，而是货真价实的神话威胁。",
+      "why": "线索直、规则少、既有调查也有正面冲突，两三小时能跑完，是新人第一次接触 COC 的标准答案。",
+      "tips": "前段多给氛围、允许自由探索，结尾的对抗要留足时间，别让高潮被赶掉。"
+    },
+    {
+      "id": "coc-edge-of-darkness",
+      "titleZh": "黑暗边缘",
+      "titleEn": "Edge of Darkness",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "入门模组",
+      "players": "2-5（推荐4）",
+      "duration": "1次团（3-4小时）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《COC 入门套装》",
+      "url": "https://www.chaosium.com/call-of-cthulhu-starter-set/",
+      "source": "《COC 入门套装》(Starter Set) 收录的三篇入门剧本之一",
+      "aliases": [
+        "Edge of Darkness",
+        "黑暗边缘"
+      ],
+      "tags": [
+        "克苏鲁",
+        "仪式",
+        "农舍",
+        "入门",
+        "官方套装"
+      ],
+      "summary": "老友临终托付：把他的遗体送回乡下农舍，并替他收拾几十年前搞砸的一场仪式。亡灵、旧书与农舍恶灵等着调查员。",
+      "why": "教科书式的“仪式型”COC：查资料、找材料、赶在时限前完成收尾，流程完整又不冗长。",
+      "tips": "给玩家一份清晰的仪式材料清单，让他们自己分配任务，最后阶段会很自然地从调查转成行动。"
+    },
+    {
+      "id": "coc-paper-chase",
+      "titleZh": "纸片追寻",
+      "titleEn": "Paper Chase",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "短团",
+      "players": "1-2（推荐2）",
+      "duration": "1次团（1-2小时）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《COC 入门套装》",
+      "url": "https://www.chaosium.com/call-of-cthulhu-starter-set/",
+      "source": "《COC 入门套装》收录，官方面向 1-2 名调查员设计",
+      "aliases": [
+        "Paper Chase",
+        "寻纸",
+        "纸片追逐"
+      ],
+      "tags": [
+        "克苏鲁",
+        "短篇",
+        "单人友好",
+        "入门",
+        "官方套装"
+      ],
+      "summary": "一位教授失踪，线索指向他的旧宅与地下室；找到的东西比失踪更让人难受。",
+      "why": "人数少、时长短，最适合只有一两个朋友、想快速体验 COC 的场合。",
+      "tips": "1 人团时把调查线索做厚一点，用教授留下的手记当主要推理材料。"
+    },
+    {
+      "id": "coc-dead-man-stomp",
+      "titleZh": "死者之踏",
+      "titleEn": "Dead Man Stomp",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "短团",
+      "players": "2-5（推荐4）",
+      "duration": "1次团（3-4小时）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《COC 入门套装》",
+      "url": "https://www.chaosium.com/call-of-cthulhu-starter-set/",
+      "source": "《COC 入门套装》收录",
+      "aliases": [
+        "Dead Man Stomp",
+        "亡灵舞步"
+      ],
+      "tags": [
+        "克苏鲁",
+        "1920年代",
+        "爵士",
+        "氛围",
+        "官方套装"
+      ],
+      "summary": "1920 年代哈莱姆，一支小号和一块诡异护符让死者跟着节奏起舞，背后是外神的算计。",
+      "why": "气氛独特、角色扮演空间大，适合喜欢演人物、配乐带情绪的团。",
+      "tips": "备一段爵士乐当背景，把“音乐让死者动起来”当作视觉奇观来演，比讲解更有效。"
+    },
+    {
+      "id": "coc-alone-against-the-flames",
+      "titleZh": "独自面对火焰",
+      "titleEn": "Alone Against the Flames",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "单人冒险",
+      "players": "1（单人）",
+      "duration": "1-2小时",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《COC 入门套装》",
+      "url": "https://www.chaosium.com/call-of-cthulhu-starter-set/",
+      "source": "《COC 入门套装》第一册（官方单人剧本）",
+      "aliases": [
+        "Alone Against the Flames",
+        "独面火焰",
+        "火焰独行"
+      ],
+      "tags": [
+        "克苏鲁",
+        "单人",
+        "学规则",
+        "入门",
+        "官方套装"
+      ],
+      "summary": "官方单人剧本：边读边学规则和建卡，你在新英格兰小镇 Emberhead 撞进一场祭祀阴谋。",
+      "why": "不用凑人、不用 KP，一个人也能把 COC 的判定、SAN 和战斗走一遍。",
+      "tips": "建议第一次当玩家的人先单人跑一遍；KP 也可以用它熟悉规则叙述节奏。"
+    },
+    {
+      "id": "coc-lightless-beacon",
+      "titleZh": "无光灯塔",
+      "titleEn": "The Lightless Beacon",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "免费试玩",
+      "players": "2-4（推荐3）",
+      "duration": "1次团（2-3小时）",
+      "difficulty": "新手友好",
+      "free": true,
+      "price": "免费",
+      "url": "https://chaosium.itch.io/the-lightless-beacon",
+      "source": "Chaosium 官方免费剧本（官方 itch.io 页面发放）",
+      "aliases": [
+        "The Lightless Beacon",
+        "无灯灯塔"
+      ],
+      "tags": [
+        "克苏鲁",
+        "孤岛",
+        "倒计时",
+        "免费",
+        "入门"
+      ],
+      "summary": "灯塔岛：船难幸存者、涨潮的海水，还有一群不打算让你等到天亮的东西。",
+      "why": "免费、结构干净，带明确的倒计时压力，是教新人“时间也是一种资源”的好材料。",
+      "tips": "把涨潮做成可见的进度提示（每半小时推一格），玩家会自己开始冒险。"
+    },
+    {
+      "id": "coc-dead-light",
+      "titleZh": "死光",
+      "titleEn": "Dead Light",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "短团",
+      "players": "2-4（推荐3）",
+      "duration": "1次团（3-4小时）",
+      "difficulty": "进阶",
+      "free": false,
+      "price": "$14.99",
+      "url": "https://www.chaosium.com/dead-light-and-other-dark-turns/",
+      "source": "《Dead Light and Other Dark Turns》合集（CHA23159）",
+      "aliases": [
+        "Dead Light",
+        "死光",
+        "黑暗转折"
+      ],
+      "tags": [
+        "克苏鲁",
+        "公路",
+        "怪物",
+        "逃亡",
+        "现代"
+      ],
+      "summary": "暴雨夜、抛锚的加油站和一团追着光跑的怪物；调查员要做的是活下去并搞清它要什么。",
+      "why": "少见的高压“逃亡型”COC，怪物威胁直观，非常适合当作第一次真正吓到玩家的团。",
+      "tips": "别把它打成刷怪战：信息与逃路比伤害重要，KP 要敢于让环境恶化。"
+    },
+    {
+      "id": "coc-doors-to-darkness",
+      "titleZh": "黑暗之门",
+      "titleEn": "Doors to Darkness",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "入门模组",
+      "players": "2-5（推荐4）",
+      "duration": "2-4次团（含五个短篇）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "$34.95",
+      "url": "https://www.chaosium.com/doors-to-darkness-hardcover/",
+      "source": "Chaosium 官方入门剧本集（CHA23148），五个新手向剧本 + 带团建议章节",
+      "aliases": [
+        "Doors to Darkness",
+        "黑暗之门合集"
+      ],
+      "tags": [
+        "克苏鲁",
+        "合集",
+        "新手KP",
+        "官方向导",
+        "短篇"
+      ],
+      "summary": "专为新手 KP 与新手团设计的五个独立短剧本合集，每篇都带引导提示和“为什么这样设计”的说明。",
+      "why": "跑完《鬼屋》之后最省心的下一步：一次买齐五个可直接开的团，还附带团教学。",
+      "tips": "先读它前面的带团建议章节，再挑一篇最符合你团口味的开。"
+    },
+    {
+      "id": "coc-gateways-to-terror",
+      "titleZh": "恐怖之门",
+      "titleEn": "Gateways to Terror",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "入门模组",
+      "players": "1-4（预置4名角色）",
+      "duration": "1次团（1-3小时）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "$19.99",
+      "url": "https://www.chaosium.com/gateways-to-terror/",
+      "source": "Chaosium 官方剧本集（CHA23140），收录《死者之城》《地窖里有什么？》《借宿的死者》",
+      "aliases": [
+        "Gateways to Terror",
+        "恐怖之门合集"
+      ],
+      "tags": [
+        "克苏鲁",
+        "一小时团",
+        "展会",
+        "预置角色",
+        "入门"
+      ],
+      "summary": "三个一小时级别的演示剧本合集，每个都带四张预置角色卡，拿来就能开。",
+      "why": "为展会与短时段设计：适合带全新人快速体验，也适合线上临时凑一场。",
+      "tips": "用预置角色省掉建卡时间；一小时团务必掐表，否则会拖成三小时。"
+    },
+    {
+      "id": "coc-whats-in-the-cellar",
+      "titleZh": "地窖里有什么？",
+      "titleEn": "What's in the Cellar?",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "短团",
+      "players": "1-4（预置4名角色）",
+      "duration": "1次团（约1小时）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《恐怖之门》",
+      "url": "https://www.chaosium.com/gateways-to-terror/",
+      "source": "收录于《Gateways to Terror》(CHA23140)",
+      "aliases": [
+        "What's in the Cellar?",
+        "地窖疑云"
+      ],
+      "tags": [
+        "克苏鲁",
+        "一小时团",
+        "宅邸",
+        "新手",
+        "短篇"
+      ],
+      "summary": "一栋老宅、一间上锁的地窖，和屋主不肯解释的沉默；答案就在下面。",
+      "why": "极短、极集中，只有一个场景却能把调查、恐惧和抉择压缩在一小时内。",
+      "tips": "把地窖门当成唯一目标点，玩家越接近它，气氛越要收紧。"
+    },
+    {
+      "id": "coc-the-necropolis",
+      "titleZh": "死者之城",
+      "titleEn": "The Necropolis",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "短团",
+      "players": "1-4（预置4名角色）",
+      "duration": "1次团（约1小时）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《恐怖之门》",
+      "url": "https://www.chaosium.com/gateways-to-terror/",
+      "source": "收录于《Gateways to Terror》(CHA23140)",
+      "aliases": [
+        "The Necropolis",
+        "墓地之城"
+      ],
+      "tags": [
+        "克苏鲁",
+        "一小时团",
+        "埃及",
+        "考古",
+        "短篇"
+      ],
+      "summary": "埃及考古现场的地下墓室：刚打开的石门后面，似乎还有人比你们更早进去过。",
+      "why": "“考古挖到不该挖的东西”是 COC 的核心母题，这一篇把它压缩成一小时的完整体验。",
+      "tips": "强调幽闭与方向感，用“回程的路变了”来制造不安，比突然跳怪更吓人。"
+    },
+    {
+      "id": "coc-the-dead-boarder",
+      "titleZh": "借宿的死者",
+      "titleEn": "The Dead Boarder",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "短团",
+      "players": "1-4（预置4名角色）",
+      "duration": "1次团（约1小时）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《恐怖之门》",
+      "url": "https://www.chaosium.com/gateways-to-terror/",
+      "source": "收录于《Gateways to Terror》(CHA23140)",
+      "aliases": [
+        "The Dead Boarder",
+        "死去的房客"
+      ],
+      "tags": [
+        "克苏鲁",
+        "一小时团",
+        "公寓",
+        "推理",
+        "短篇"
+      ],
+      "summary": "公寓里一位房客死了，可同住的人都不太愿意报警——每个人都在隐瞒一点什么。",
+      "why": "纯调查型短篇，几乎没有战斗，最适合喜欢问话和理线索的团。",
+      "tips": "给每个 NPC 一个“不能说的秘密”，玩家问对问题时再逐步放。"
+    },
+    {
+      "id": "coc-masks-of-nyarlathotep",
+      "titleZh": "奈亚拉托提普的面具",
+      "titleEn": "Masks of Nyarlathotep",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "战役",
+      "players": "3-6（推荐4）",
+      "duration": "长期战役（数十次团）",
+      "difficulty": "老手",
+      "free": false,
+      "price": "以 Chaosium 官网定价为准",
+      "url": "https://www.chaosium.com/call-of-cthulhu-rpg/",
+      "source": "Chaosium 经典环球战役（7版重制）",
+      "aliases": [
+        "Masks of Nyarlathotep",
+        "面具",
+        "MoN"
+      ],
+      "tags": [
+        "克苏鲁",
+        "战役",
+        "环球",
+        "邪教",
+        "经典"
+      ],
+      "summary": "从纽约到伦敦、开罗、内罗毕、上海，追查一个跨国邪教网络与“面具”背后的东西。",
+      "why": "COC 公认的战役天花板：调查、旅行、组织对抗与角色成长都是完整的。",
+      "tips": "先跑几个短团再上；需要长期固定团、大量手账与线索管理，KP 不要临时起意开。"
+    },
+    {
+      "id": "coc-horror-on-the-orient-express",
+      "titleZh": "东方快车上的恐怖",
+      "titleEn": "Horror on the Orient Express",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "战役",
+      "players": "3-5（推荐4）",
+      "duration": "长期战役（多次团）",
+      "difficulty": "老手",
+      "free": false,
+      "price": "以 Chaosium 官网定价为准",
+      "url": "https://www.chaosium.com/call-of-cthulhu-rpg/",
+      "source": "Chaosium 经典战役（7版重制）",
+      "aliases": [
+        "Horror on the Orient Express",
+        "东方快车",
+        "HotOE"
+      ],
+      "tags": [
+        "克苏鲁",
+        "战役",
+        "旅行",
+        "经典",
+        "长线"
+      ],
+      "summary": "一趟横穿欧洲的列车之旅，车厢里每个人都在隐瞒，而目的地比旅途更糟。",
+      "why": "封闭空间 + 长途旅行 + 分段调查，是“旅途型战役”的范本。",
+      "tips": "把它拆成“每一站一个小目标”，避免玩家在漫长旅途中失去方向感。"
+    },
+    {
+      "id": "coc-the-two-headed-serpent",
+      "titleZh": "双头蛇",
+      "titleEn": "The Two-Headed Serpent",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "战役",
+      "players": "3-6（推荐4）",
+      "duration": "长期战役（多次团）",
+      "difficulty": "老手",
+      "free": false,
+      "price": "以 Chaosium 官网定价为准",
+      "url": "https://www.chaosium.com/call-of-cthulhu-rpg/",
+      "source": "Pulp Cthulhu 规则配套战役（Chaosium）",
+      "aliases": [
+        "The Two-Headed Serpent",
+        "双头蛇战役"
+      ],
+      "tags": [
+        "克苏鲁",
+        "Pulp",
+        "战役",
+        "动作",
+        "老手"
+      ],
+      "summary": "为 Pulp Cthulhu 写的环球动作向战役：邪教、丛林、飞艇与两个头的敌人。",
+      "why": "想跑“能打能开枪”的爽快 COC 时，这是官方配套度最高的长战役。",
+      "tips": "务必用 Pulp Cthulhu 的额外生命与天赋规则，用原版规则跑会团灭得很快。"
+    },
+    {
+      "id": "coc-petersens-abominations",
+      "titleZh": "彼得森的可憎之物",
+      "titleEn": "Petersen's Abominations",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "短团",
+      "players": "2-5（推荐4）",
+      "duration": "2-4次团（五个剧本）",
+      "difficulty": "进阶",
+      "free": false,
+      "price": "以 Chaosium 官网定价为准",
+      "url": "https://www.chaosium.com/call-of-cthulhu-rpg/",
+      "source": "Sandy Petersen 执笔的 COC 7版剧本集（Chaosium）",
+      "aliases": [
+        "Petersen's Abominations",
+        "彼得森的可憎之物合集"
+      ],
+      "tags": [
+        "克苏鲁",
+        "合集",
+        "Petersen",
+        "现代",
+        "进阶"
+      ],
+      "summary": "COC 原作者 Sandy Petersen 写的五个独立剧本，题材从现代都市到荒诞恐怖。",
+      "why": "想看看“规则作者本人怎么设计恐怖”的人必读，每篇都有强烈的作者风格。",
+      "tips": "五个剧本风格差异大，先按你团的接受度挑选，不要一次全开。"
+    },
+    {
+      "id": "coc-the-children-of-fear",
+      "titleZh": "恐惧之子",
+      "titleEn": "The Children of Fear",
+      "system": "coc7",
+      "systemZh": "克苏鲁的呼唤7版",
+      "type": "战役",
+      "players": "3-5（推荐4）",
+      "duration": "长期战役（多次团）",
+      "difficulty": "进阶",
+      "free": false,
+      "price": "以 Chaosium 官网定价为准",
+      "url": "https://www.chaosium.com/call-of-cthulhu-rpg/",
+      "source": "Chaosium 7版战役",
+      "aliases": [
+        "The Children of Fear",
+        "恐惧之子战役"
+      ],
+      "tags": [
+        "克苏鲁",
+        "战役",
+        "亚洲",
+        "旅行",
+        "进阶"
+      ],
+      "summary": "1930 年代横跨亚洲的远征战役，调查队一路追着线索走向高原与更古老的东西。",
+      "why": "少见地把舞台放在亚洲，对中文团来说代入感与素材都好用。",
+      "tips": "旅行段是重点，提前准备地图与当地风俗小料，能让“赶路”变成内容。"
+    },
+    {
+      "id": "dnd-lost-mine-of-phandelver",
+      "titleZh": "凡达林的失落矿坑",
+      "titleEn": "Lost Mine of Phandelver",
+      "system": "dnd5e",
+      "systemZh": "龙与地下城5版",
+      "type": "入门模组",
+      "players": "3-5（推荐4）",
+      "duration": "短战役（4-6次团）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《D&D 新手套装》（D&D Beyond 有电子版）",
+      "url": "https://www.dndbeyond.com/sources/lmop",
+      "source": "D&D 5e 新手套装（Starter Set）入门战役，D&D Beyond 提供在线版本",
+      "aliases": [
+        "Lost Mine of Phandelver",
+        "LMoP",
+        "凡达林矿坑",
+        "矿坑"
+      ],
+      "tags": [
+        "D&D",
+        "入门",
+        "地城",
+        "小镇",
+        "经典"
+      ],
+      "summary": "从护送货车开始的地城入门战役：哥布林、小镇凡达林、以及一座被遗忘的矿坑。",
+      "why": "5e 最经典的入门战役，节奏、地城与小镇社交的比例几乎是教学范本。",
+      "tips": "第一场地精伏击要打得漂亮：用掩体、分散站位，让新人第一战就有紧张感。"
+    },
+    {
+      "id": "dnd-phandelver-and-below",
+      "titleZh": "凡达林之下：破碎方尖碑",
+      "titleEn": "Phandelver and Below: The Shattered Obelisk",
+      "system": "dnd5e",
+      "systemZh": "龙与地下城5版",
+      "type": "战役",
+      "players": "3-6（推荐4）",
+      "duration": "战役（1-12级，多次团）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "以 D&D Beyond / 官方渠道定价为准",
+      "url": "https://www.dndbeyond.com/sources/dnd/pbtso",
+      "source": "官方战役书（2023），前半为《凡达林的失落矿坑》重制版",
+      "aliases": [
+        "Phandelver and Below",
+        "破碎方尖碑",
+        "PBTtSO"
+      ],
+      "tags": [
+        "D&D",
+        "战役",
+        "重制",
+        "异怪",
+        "长线"
+      ],
+      "summary": "把经典矿坑战役扩写成 1-12 级长篇：前半是熟悉的凡达林，后半转向地下与异怪恐怖。",
+      "why": "想从入门一路跑到高等级、又不想换战役的话，这是官方给的续接方案。",
+      "tips": "前半可以快跑；进入后半前先和玩家确认“要变恐怖了”，风格转得比较猛。"
+    },
+    {
+      "id": "dnd-death-house",
+      "titleZh": "死亡之屋",
+      "titleEn": "Death House",
+      "system": "dnd5e",
+      "systemZh": "龙与地下城5版",
+      "type": "短团",
+      "players": "3-5（推荐4）",
+      "duration": "1-2次团（2-4小时）",
+      "difficulty": "进阶",
+      "free": false,
+      "price": "随《斯特拉德的诅咒》",
+      "url": "https://www.dndbeyond.com/sources/dnd/cos",
+      "source": "《Curse of Strahd》开篇入门冒险",
+      "aliases": [
+        "Death House",
+        "死亡之屋",
+        "鬼屋"
+      ],
+      "tags": [
+        "D&D",
+        "恐怖",
+        "鬼屋",
+        "低等级",
+        "短篇"
+      ],
+      "summary": "一对兄妹把你们引进一栋会“吃人”的宅子，想出去就得先下到地下室。",
+      "why": "D&D 里少见的纯恐怖短篇，1 级角色也能跑，气氛压迫感强。",
+      "tips": "把它当恐怖片而不是地城来跑：强调声音、气味和退路被封。"
+    },
+    {
+      "id": "dnd-the-wild-sheep-chase",
+      "titleZh": "狂野羊追逐",
+      "titleEn": "The Wild Sheep Chase",
+      "system": "dnd5e",
+      "systemZh": "龙与地下城5版",
+      "type": "免费试玩",
+      "players": "3-5（推荐4）",
+      "duration": "1次团（1-2小时）",
+      "difficulty": "新手友好",
+      "free": true,
+      "price": "免费/自定价",
+      "url": "https://winghornpress.com/adventures/",
+      "source": "Winghorn Press 免费短冒险（作者主页 adventures 栏目）",
+      "aliases": [
+        "The Wild Sheep Chase",
+        "狂野羊追逐",
+        "羊 chase"
+      ],
+      "tags": [
+        "D&D",
+        "免费",
+        "搞笑",
+        "新手DM",
+        "短篇"
+      ],
+      "summary": "一位法师被变成了羊，还带着一群追杀的雇佣兵来找你帮忙；一场欢脱的一小时冒险。",
+      "why": "第一次当 DM 的最佳选择之一：结构短、笑点足、容错高，跑砸了也不心疼。",
+      "tips": "别压玩家的骚操作，这个本的乐趣就在于让羊法师被折腾。"
+    },
+    {
+      "id": "dnd-curse-of-strahd",
+      "titleZh": "斯特拉德的诅咒",
+      "titleEn": "Curse of Strahd",
+      "system": "dnd5e",
+      "systemZh": "龙与地下城5版",
+      "type": "战役",
+      "players": "3-6（推荐4）",
+      "duration": "战役（1-10级，多次团）",
+      "difficulty": "进阶",
+      "free": false,
+      "price": "以 D&D Beyond / 官方渠道定价为准",
+      "url": "https://www.dndbeyond.com/sources/dnd/cos",
+      "source": "D&D 5e 官方战役（哥特恐怖）",
+      "aliases": [
+        "Curse of Strahd",
+        "CoS",
+        "斯特拉德",
+        "鸦阁"
+      ],
+      "tags": [
+        "D&D",
+        "哥特恐怖",
+        "战役",
+        "沙盒",
+        "经典"
+      ],
+      "summary": "被雾气困在巴洛维亚，吸血鬼领主斯特拉德在城堡里等着你们；半沙盒的哥特恐怖战役。",
+      "why": "5e 口碑最好的战役之一：恐怖氛围、沙盒自由度和反派塑造都很强。",
+      "tips": "先读完整本再开；斯特拉德要反复出场骚扰，别把他留到最终战才露面。"
+    },
+    {
+      "id": "dnd-dragons-of-icespire-peak",
+      "titleZh": "冰塔峰之龙",
+      "titleEn": "Dragons of Icespire Peak",
+      "system": "dnd5e",
+      "systemZh": "龙与地下城5版",
+      "type": "入门模组",
+      "players": "3-5（推荐4）",
+      "duration": "短战役（4-6次团）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "随《D&D 精华套装》（Essentials Kit）",
+      "url": "https://www.dndbeyond.com/sources/dnd/doip",
+      "source": "D&D 5e 精华套装（Essentials Kit）配套入门战役",
+      "aliases": [
+        "Dragons of Icespire Peak",
+        "DoIP",
+        "冰塔峰"
+      ],
+      "tags": [
+        "D&D",
+        "入门",
+        "任务板",
+        "龙",
+        "短战役"
+      ],
+      "summary": "围绕小镇任务板展开的入门战役：一条白龙和一群在附近作乱的东西。",
+      "why": "任务板结构对新手 DM 极其友好，玩家自己挑任务，准备量小。",
+      "tips": "每次团前只准备玩家可能选的两三个任务，其余的留到下次。"
+    },
+    {
+      "id": "dnd-waterdeep-dragon-heist",
+      "titleZh": "深水城：龙之金库",
+      "titleEn": "Waterdeep: Dragon Heist",
+      "system": "dnd5e",
+      "systemZh": "龙与地下城5版",
+      "type": "战役",
+      "players": "3-6（推荐4）",
+      "duration": "战役（1-5级，多次团）",
+      "difficulty": "进阶",
+      "free": false,
+      "price": "以 D&D Beyond / 官方渠道定价为准",
+      "url": "https://www.dndbeyond.com/sources/dnd/wdh",
+      "source": "D&D 5e 官方战役（城市冒险）",
+      "aliases": [
+        "Waterdeep: Dragon Heist",
+        "WDH",
+        "龙之金库",
+        "深水城"
+      ],
+      "tags": [
+        "D&D",
+        "城市",
+        "阴谋",
+        "低等级",
+        "沙盒"
+      ],
+      "summary": "深水城一笔失踪的巨款，四股势力同时盯上它；玩家要在城市里跑腿、结盟、抢在别人前面。",
+      "why": "少见的“城市阴谋”战役，几乎没有长途地城，适合喜欢社交与推理的团。",
+      "tips": "四种反派可选，选一种就坚持；给玩家一张势力关系图，城市才不会糊成一团。"
+    },
+    {
+      "id": "pf2e-beginner-box",
+      "titleZh": "初学者的盒子",
+      "titleEn": "Pathfinder Beginner Box",
+      "system": "pf2e",
+      "systemZh": "开拓者第二版",
+      "type": "入门模组",
+      "players": "1-4（另需1名GM）",
+      "duration": "1-2次团",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "以 Paizo 官网定价为准",
+      "url": "https://paizo.com/pathfinder/beginnerbox",
+      "source": "Paizo 官方 PF2e 入门盒装（含简化规则、预置角色与入门地城）",
+      "aliases": [
+        "Beginner Box",
+        "PF2e 新手盒",
+        "初学者的盒子"
+      ],
+      "tags": [
+        "PF2e",
+        "入门",
+        "盒装",
+        "预置角色",
+        "官方"
+      ],
+      "summary": "PF2e 的官方入门盒：简化规则书、预置角色、地图与一个循序渐进的入门地城。",
+      "why": "PF2e 规则密度高，用盒子按部就班走一遍，比直接啃核心规则书省一半时间。",
+      "tips": "按盒子顺序逐房间教学，别一上来就放开全部规则。"
+    },
+    {
+      "id": "pf2e-abomination-vaults",
+      "titleZh": "憎恶地窖",
+      "titleEn": "Abomination Vaults",
+      "system": "pf2e",
+      "systemZh": "开拓者第二版",
+      "type": "战役",
+      "players": "3-5（推荐4）",
+      "duration": "战役（1-10级，多次团）",
+      "difficulty": "进阶",
+      "free": false,
+      "price": "以 Paizo 官网定价为准",
+      "url": "https://paizo.com/pathfinder",
+      "source": "Paizo 官方 PF2e 冒险之路（Adventure Path）",
+      "aliases": [
+        "Abomination Vaults",
+        "AV",
+        "憎恶地窖"
+      ],
+      "tags": [
+        "PF2e",
+        "地城",
+        "战役",
+        "恐怖",
+        "长线"
+      ],
+      "summary": "灯塔下的巨型地城，一层层往下都是不该被放出来的东西；PF2e 口碑最好的地城战役之一。",
+      "why": "结构集中（一个地城 + 一个小镇），对新手 GM 比横跨大陆的冒险之路好带得多。",
+      "tips": "让小镇 NPC 反复出现，地城才不会变成纯粹的房间清点。"
+    },
+    {
+      "id": "dg-need-to-know",
+      "titleZh": "三角洲绿：须知",
+      "titleEn": "Delta Green: Need to Know",
+      "system": "dg",
+      "systemZh": "三角洲绿（Delta Green）",
+      "type": "免费试玩",
+      "players": "2-4（推荐3）",
+      "duration": "1次团（2-3小时）",
+      "difficulty": "新手友好",
+      "free": true,
+      "price": "免费",
+      "url": "https://www.delta-green.com/start-here/",
+      "source": "Arc Dream 官方免费快速入门《Need to Know》：含精简规则、预置特工与入门剧本《Last Things Last》",
+      "aliases": [
+        "Delta Green: Need to Know",
+        "DG 快速入门",
+        "须知"
+      ],
+      "tags": [
+        "DG",
+        "免费",
+        "现代",
+        "阴谋",
+        "入门"
+      ],
+      "summary": "DG 的官方免费快速入门：精简规则 + 预置特工 + 入门剧本《Last Things Last》，现代背景下的政府特工对抗神话。",
+      "why": "想试“现代 + 阴谋 + 克苏鲁”的口味，这是零成本的正门。",
+      "tips": "先按它给的流程跑一遍，再决定要不要买核心规则书。"
+    },
+    {
+      "id": "dg-last-things-last",
+      "titleZh": "最后的旧事",
+      "titleEn": "Last Things Last",
+      "system": "dg",
+      "systemZh": "三角洲绿（Delta Green）",
+      "type": "入门模组",
+      "players": "2-4（推荐3）",
+      "duration": "1次团（2-3小时）",
+      "difficulty": "新手友好",
+      "free": true,
+      "price": "免费（随《Need to Know》）",
+      "url": "https://www.delta-green.com/start-here/",
+      "source": "收录于官方免费快速入门《Delta Green: Need to Know》",
+      "aliases": [
+        "Last Things Last",
+        "最后的旧事"
+      ],
+      "tags": [
+        "DG",
+        "免费",
+        "入门",
+        "调查",
+        "短篇"
+      ],
+      "summary": "去清理一位已故特工的公寓，按规定销毁所有不该留下的东西——包括他自己留下的。",
+      "why": "DG 最著名的入门剧本：一间公寓、一个秘密，两小时就能把 DG 的味道讲清楚。",
+      "tips": "别急着让玩家翻到最里面那间，让“该不该看”的犹豫多停一会儿。"
+    },
+    {
+      "id": "cpr-jumpstart-kit",
+      "titleZh": "赛博朋克 RED 启程包",
+      "titleEn": "Cyberpunk RED Jumpstart Kit",
+      "system": "cyberpunk-red",
+      "systemZh": "赛博朋克 RED",
+      "type": "入门模组",
+      "players": "3-5（推荐4）",
+      "duration": "入门战役（2-3次团）",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "以 R. Talsorian 商店定价为准",
+      "url": "https://talsorianstore.com/products/cyberpunk-red-jumpstart-kit-digital-pdf",
+      "source": "R. Talsorian Games 官方盒装入门（含简化规则、预置角色与入门剧本）",
+      "aliases": [
+        "Jumpstart Kit",
+        "RED 启程包",
+        "CPR 新手包"
+      ],
+      "tags": [
+        "赛博朋克",
+        "入门",
+        "预置角色",
+        "盒装",
+        "官方"
+      ],
+      "summary": "官方入门盒：精简版规则、预置角色与入门剧本，把 2045 年夜之城的基调一次讲清。",
+      "why": "CPR 规则不轻，从启程包进比直接读核心书快，也更容易拉新人。",
+      "tips": "先跑预置角色，别在第一场就纠结全套改装与网络运行规则。"
+    },
+    {
+      "id": "cpr-easy-mode",
+      "titleZh": "赛博朋克 RED 轻松模式",
+      "titleEn": "Cyberpunk RED Easy Mode",
+      "system": "cyberpunk-red",
+      "systemZh": "赛博朋克 RED",
+      "type": "免费试玩",
+      "players": "2-4（推荐3）",
+      "duration": "1次团",
+      "difficulty": "新手友好",
+      "free": true,
+      "price": "免费",
+      "url": "https://rtalsoriangames.com/cyberpunk/",
+      "source": "R. Talsorian Games 官方免费简化规则（Cyberpunk RED 产品页内获取）",
+      "aliases": [
+        "Easy Mode",
+        "RED 轻松模式"
+      ],
+      "tags": [
+        "赛博朋克",
+        "免费",
+        "入门",
+        "试玩"
+      ],
+      "summary": "官方免费简化版：砍掉大部分子系统，保留核心判定与赛博朋克的气质，用来试水最省事。",
+      "why": "零成本判断“这个团适不适合我们”，喜欢再上启程包或核心书。",
+      "tips": "一晚上的事，别把它当长团开；跑完直接问玩家要不要升级到完整规则。"
+    },
+    {
+      "id": "pf2e-troubles-in-otari",
+      "titleZh": "奥塔里之乱",
+      "titleEn": "Troubles in Otari",
+      "system": "pf2e",
+      "systemZh": "开拓者第二版",
+      "type": "短团",
+      "players": "3-4（推荐4）",
+      "duration": "2-4次团",
+      "difficulty": "新手友好",
+      "free": false,
+      "price": "以 Paizo 官网定价为准",
+      "url": "https://paizo.com/pathfinder",
+      "source": "Paizo 官方 PF2e 短篇冒险（入门盒之后的衔接）",
+      "aliases": [
+        "Troubles in Otari",
+        "奥塔里之乱"
+      ],
+      "tags": [
+        "PF2e",
+        "短篇",
+        "衔接",
+        "小镇",
+        "官方"
+      ],
+      "summary": "入门盒之后的小镇短篇集：几件互相独立的小事件，把 PF2e 的常用规则逐一走一遍。",
+      "why": "从 Beginner Box 到长篇冒险之路之间最好用的过渡，官方设计就是给新团练手的。",
+      "tips": "把每件小事件当成一次规则教学，跑完再进大冒险。"
+    }
+  ]
+}

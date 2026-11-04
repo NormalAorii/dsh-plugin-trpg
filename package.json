@@ -1,0 +1,57 @@
+{
+  "name": "dsh-plugin-trpg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TRPG 跑团智囊：国内外 TRPG/跑团咨询 QQ 机器人插件。覆盖 COC/DND 规则速查、模组推荐、随机车卡与掷骰判定、DriveThruRPG 最新免费/低价新品、混沌元素社（Chaosium）新品、国内外跑团社区热帖与入坑指南，并支持生成图文卡片。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "icon": "icon.svg",
+  "files": [
+    "index.js",
+    "lib",
+    "data",
+    "locale",
+    "scripts",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "trpg",
+    "ttrpg",
+    "call-of-cthulhu",
+    "dnd",
+    "qq-bot",
+    "tabletop",
+    "zh"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.2.0-rc.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "smoke": "node scripts/smoke.mjs",
+    "cards": "node scripts/cards-smoke.mjs"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "updatedAt": "2026-10-31",
+  "note": "可选离线快照索引；实际降级快照由各数据源适配器自己维护（chaosium-snapshot.json / dtrpg-snapshot.json）。此文件仅用于 /meta 统计与占位。",
+  "chaosium": [],
+  "dtrpg": [],
+  "community": [],
+  "news": []
+}

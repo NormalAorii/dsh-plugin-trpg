@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17102b"/>
+      <stop offset="1" stop-color="#0b0910"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8c15a"/>
+      <stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="26" fill="url(#bg)" stroke="#a855f7" stroke-opacity=".45" stroke-width="2"/>
+  <!-- d20 body -->
+  <path d="M64 22 96 41v34L64 94 32 75V41z" fill="none" stroke="url(#g)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M64 22v30m0 0 26 20M64 52 38 72M64 94V78m-26-6 26-20 26 20M64 52 96 41M64 52 32 41" fill="none" stroke="#e8c15a" stroke-width="1.6" stroke-opacity=".8" stroke-linejoin="round"/>
+  <circle cx="64" cy="58" r="4.4" fill="#e8c15a"/>
+  <!-- magnifier -->
+  <circle cx="88" cy="84" r="17" fill="#0b0910" stroke="#a855f7" stroke-width="4"/>
+  <path d="M100 96l11 11" stroke="#a855f7" stroke-width="6" stroke-linecap="round"/>
+  <path d="M81 79c2-4 6-6 10-6" stroke="#e8c15a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  <!-- tentacle curl -->
+  <path d="M42 96c-5 4-4 10 1 12 4 2 8-1 9-5" fill="none" stroke="#6d28d9" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,1017 @@
+{
+  "updatedAt": "2026-11-01",
+  "note": "按规则名查询用。价格取自各自官方商店实测值；人民币为 Haunted Table 商城 CNY 现价，其余按页面货币标注，抓不到的写「以页面为准」。",
+  "games": [
+    {
+      "id": "triangle-agency",
+      "nameZh": "三角机构",
+      "nameEn": "Triangle Agency",
+      "aliases": [
+        "三角机构",
+        "TA",
+        "Triangle Agency: Paranormal Investigation TTRPG"
+      ],
+      "publisher": "Haunted Table",
+      "publisherZh": "Haunted Table（美国乔治亚州雅典市的独立出版/设计团队）",
+      "releaseYear": 2024,
+      "genre": "超自然调查 / 公司讽刺恐怖（新怪谈）",
+      "dice": "仅 d4，唯三至上：掷出 3 即成功（约 25% 掌控力）",
+      "summary": "你是三角机构的新员工，工作内容是收容异常、填表归档，顺便别被现实本身开除。规则只用 d4，检定走「唯三至上」——掷出 3 才算成功，成功率天然只有四分之一，所以玩法的重心不是「怎么赢」，而是失败之后如何结算代价、如何向上级解释。整体是公司讽刺 + 新怪谈调查：用职场流程（KPI、合规、人事）包装 SCP 式异常，桌上很容易跑出黑色喜剧。2025 年 ENnie 金奖作品，中文版由三局两胜（BO3 Studio）引进。",
+      "why": "如果你喜欢 SCP、《控制》、《X 档案》那种「机构内部视角」，又能接受大概率失败的黑色幽默，这是近年最有辨识度的独立系统之一。",
+      "beginner": "先拿官方免费样章（The Vault 的两篇完整任务）跑一局短团；车卡只需定三件事——你的异常、你的现实、你的职能（ARC），不用一上来啃完整本规则。",
+      "chineseSupport": "有官方简体中文版：三局两胜 BO3 Studio 众筹引进，官方英文发行页标注「China from BO3 Studio，2026 年印刷」，中文名《三角机构》。BO3 官方论坛有中文入门指南与民间 ARC 扩展辑录，中文团处在起步阶段。",
+      "official": {
+        "site": "https://shop.hauntedtable.games/",
+        "chinesePublisher": "https://www.bo3studio.com/",
+        "discord": "https://discord.hauntedtable.games"
+      },
+      "stores": [
+        {
+          "label": "Haunted Table 官网商城（核心书：实体 + PDF）",
+          "url": "https://shop.hauntedtable.games/products/triangle-agency-core-rulebook",
+          "price": "¥465（实体书 + 数字 PDF）",
+          "free": false
+        },
+        {
+          "label": "Haunted Table 官网（纯数字 PDF）",
+          "url": "https://shop.hauntedtable.games/products/digital-triangle-agency-core-rulebook-preorder",
+          "price": "¥233（仅数字 PDF）",
+          "free": false,
+          "note": "只买 PDF 走这个；官网仍标 PREORDER，实际发货状态以商品页为准"
+        },
+        {
+          "label": "Modiphius（英国/欧洲分销）",
+          "url": "https://modiphius.net/collections/triangle-agency",
+          "price": "以 Modiphius 页面为准",
+          "free": false
+        },
+        {
+          "label": "The Vault 在 DriveThruRPG",
+          "url": "https://www.drivethrurpg.com/en/product/505957/The-Vault-Missions-for-Triangle-Agency",
+          "price": "以 DTRPG 页面为准",
+          "free": false
+        },
+        {
+          "label": "三局两胜 BO3 Studio（中文版）",
+          "url": "https://www.bo3studio.com/index.php?m=home&c=View&a=index&aid=134",
+          "price": "以 BO3 商城 / 官方淘宝店为准",
+          "free": false,
+          "note": "中文版众筹页面"
+        }
+      ],
+      "files": [
+        {
+          "label": "The Vault: 12 Missions for Triangle Agency（任务集）",
+          "url": "https://shop.hauntedtable.games/products/digital-the-vault-12-missions-for-triangle-agency-preorder",
+          "type": "扩展",
+          "price": "¥117（仅数字 PDF）",
+          "free": false,
+          "note": "12 个可独立跑的任务，新手最省事的上手方式；实体+PDF 版见同店"
+        },
+        {
+          "label": "The Vault 免费样章：Dead Quiet + Nosedive（两篇完整任务）",
+          "url": "https://cdn.shopify.com/s/files/1/0581/0464/3719/files/The_Vault_Sample_Missions_Dead_Quiet_and_Nosedive.pdf",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true
+        },
+        {
+          "label": "Triangle Agency 核心书样张（Sample Pages）",
+          "url": "https://cdn.shopify.com/s/files/1/0581/0464/3719/files/Triangle_Agency_Sample_Pages.pdf",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "只是目录页里给的最短路径，内容与 itch 版一致"
+        },
+        {
+          "label": "角色整理表（Character Organization Sheets，可填写 PDF）",
+          "url": "https://cdn.shopify.com/s/files/1/0581/0464/3719/files/Triangle_Agency_-_Character_Organization_Sheets_-_Form-Fillable.pdf",
+          "type": "工具",
+          "price": "免费",
+          "free": true,
+          "note": "打印版同页另有下载"
+        },
+        {
+          "label": "第三方出版授权 + 样式指南（Triangle Agency Third Party Publishing License）",
+          "url": "https://cdn.shopify.com/s/files/1/0581/0464/3719/files/Triangle_Agency_Third_Party_Publishing_License_and_Style_Guide.pdf",
+          "type": "工具",
+          "price": "免费",
+          "free": true,
+          "note": "想写民间扩展/上架同人材料先读这份授权，别默认「可以随便卖」；同页还有配套素材"
+        },
+        {
+          "label": "itch.io 官方免费下载区（样张/角色表/授权）",
+          "url": "https://hauntedtable.itch.io/",
+          "type": "工具",
+          "price": "免费",
+          "free": true,
+          "note": "官方 resources 页原文写明「本页内容在 itch 也全部免费下载」"
+        },
+        {
+          "label": "itch.io：Triangle Agency 社区跨界内容合集",
+          "url": "https://itch.io/c/6698379/community-content-crossovers",
+          "type": "模组",
+          "price": "以各作品页为准（多为自定价）",
+          "free": true,
+          "note": "社区做的跨界/补充材料合集，免费或 PWYW 居多；（本机网络不可直连"
+        },
+        {
+          "label": "《庄家优势》——三角机构 × Fist Ultra 联动扩展（内测）",
+          "url": "https://forum.bo3studio.com/d/87-shou-rong-ku-da-tu-xi-san-jiao-ji-gou-x-fist-ultralian-dong-kuo-zhan-zhuang-jia-you-shi-nei-ce-kai-qi",
+          "type": "扩展",
+          "price": "未公开（内测中，未发售）",
+          "free": false,
+          "note": "属内测招募，尚无可购买渠道，回答时务必说明状态"
+        },
+        {
+          "label": "The Vault: 12 Missions（实体 + 数字 PDF）",
+          "type": "扩展",
+          "url": "https://shop.hauntedtable.games/products/the-vault-12-missions-for-triangle-agency",
+          "price": "¥233（实体 + 数字 PDF）",
+          "free": false,
+          "note": "想拿实体书选这个；只想先跑任务买 ¥117 的数字版"
+        },
+        {
+          "label": "The Triangle Agenda：角色整理册（实体）",
+          "type": "工具",
+          "url": "https://shop.hauntedtable.games/products/the-triangle-agenda-character-organizer",
+          "price": "¥117",
+          "free": false,
+          "note": "面团用的角色整理册；可填写 PDF 免费，见上面的角色整理表"
+        },
+        {
+          "label": "Triangle Agency 官方骰组（实体）",
+          "type": "道具",
+          "url": "https://shop.hauntedtable.games/products/triangle-agency-dice-set-preorder",
+          "price": "¥117",
+          "free": false,
+          "note": "官方 d6 骰组，非必需，普通 d6 也能跑"
+        },
+        {
+          "label": "角色整理表（打印版 PDF）",
+          "type": "免费工具",
+          "url": "https://cdn.shopify.com/s/files/1/0581/0464/3719/files/Triangle_Agency_-_Character_Organization_Sheets_-_For_Print.pdf",
+          "price": "免费",
+          "free": true,
+          "note": "面团用的打印版角色整理表；可填写版见上面那条"
+        },
+        {
+          "label": "官方素材与免费资源页（样张 / 角色表 / 授权 / 素材包）",
+          "type": "免费材料",
+          "url": "https://shop.hauntedtable.games/pages/resources",
+          "price": "免费",
+          "free": true,
+          "note": "官方把样张、角色表、第三方授权、logo 素材都放在这一页，链接可能更新，以页面为准"
+        }
+      ],
+      "community": [
+        {
+          "label": "三局两胜 TRPG 玩家社区（BO3 官方论坛）",
+          "url": "https://forum.bo3studio.com/",
+          "lang": "cn",
+          "note": "中文版发行方的官方社区（Flarum），三角机构相关讨论最集中的中文地方"
+        },
+        {
+          "label": "BO3 论坛·三角机构入门指南",
+          "url": "https://forum.bo3studio.com/d/38-triangle-agency2025",
+          "lang": "cn",
+          "note": "标题为「【版块指南】三角机构(Triangle"
+        },
+        {
+          "label": "BO3 论坛·民间 ARC 扩展辑录",
+          "url": "https://forum.bo3studio.com/d/85-san-jiao-ji-gou-min-jian-arckuo-zhan-ji-lu",
+          "lang": "cn",
+          "note": "玩家自制 ARC（异常/现实/职能）扩展的汇总帖，想加料又不想自己写的时候用"
+        },
+        {
+          "label": "Reddit r/TheTriangleAgency",
+          "url": "https://www.reddit.com/r/TheTriangleAgency/",
+          "lang": "en",
+          "note": "英文主 subreddit，注意是 r/TheTriangleAgency 不是"
+        },
+        {
+          "label": "RPG.net 讨论帖：It's About the Triangles（Let's Read）",
+          "url": "https://forum.rpg.net/index.php?threads/its-about-the-triangles-triangle-agency.924176/",
+          "lang": "en",
+          "note": "逐章读规则的英文长帖，能看到实际玩法争议与改动建议；（本机网络不可直连"
+        },
+        {
+          "label": "Kickstarter 项目页與更新",
+          "url": "https://www.kickstarter.com/projects/hauntedtable/triangle-agency-paranormal-investigation-ttrpg",
+          "lang": "en"
+        },
+        {
+          "label": "官方 Discord（Haunted Table）",
+          "url": "https://discord.hauntedtable.games",
+          "lang": "en",
+          "note": "官网页脚给出的入口（原链接是 http）；（本机网络不可直连，插件只能给链接"
+        }
+      ],
+      "live": [
+        {
+          "id": "ta-kickstarter",
+          "label": "Triangle Agency Kickstarter 更新",
+          "url": "https://www.kickstarter.com/projects/hauntedtable/triangle-agency-paranormal-investigation-ttrpg/posts.atom",
+          "kind": "rss"
+        },
+        {
+          "id": "ta-bo3-forum",
+          "label": "三局两胜·三角机构版块新帖",
+          "url": "https://forum.bo3studio.com/api/discussions?filter[q]=%E4%B8%89%E8%A7%92%E6%9C%BA%E6%9E%84&page[limit]=10",
+          "kind": "discourse-json",
+          "note": "比标题关键词准",
+          "tag": "triangle-agency"
+        },
+        {
+          "id": "ta-modiphius",
+          "label": "Modiphius 新闻 Atom（含三角机构分销消息）",
+          "url": "https://modiphius.net/blogs/news.atom",
+          "kind": "rss",
+          "keywords": [
+            "triangle",
+            "triangle agency"
+          ]
+        },
+        {
+          "id": "ta-shop",
+          "label": "Haunted Table 商城商品目录（Shopify JSON）",
+          "url": "https://shop.hauntedtable.games/products.json?limit=250",
+          "kind": "html"
+        }
+      ],
+      "tags": [
+        "超自然调查",
+        "公司讽刺",
+        "新怪谈",
+        "d4",
+        "ENnie 金奖",
+        "中文发行",
+        "独立出版"
+      ]
+    },
+    {
+      "id": "coc7",
+      "nameZh": "克苏鲁的呼唤 7 版",
+      "nameEn": "Call of Cthulhu 7th Edition",
+      "aliases": [
+        "COC",
+        "COC7",
+        "克苏鲁",
+        "CoC 7e"
+      ],
+      "publisher": "Chaosium",
+      "publisherZh": "混沌元素（Chaosium）",
+      "releaseYear": 2014,
+      "genre": "调查恐怖 / 1920 年代与近代",
+      "dice": "d100 检定，掷骰 ≤ 技能值即成功；奖励骰/惩罚骰多掷取优",
+      "summary": "以 d100 为核心的调查恐怖游戏：查线索、拼真相，然后在理智崩溃前做选择。战斗很致命，正面硬拼基本不是答案，SAN 是第二套生命值。7 版统一了判定（常规/困难/极难），规则书写得清楚，是中文圈最主流、最容易找到团的系统。",
+      "why": "中文资料与开团人数都是第一梯队，想稳定找到团、买到模组，COC 7 版几乎无脑选。",
+      "beginner": "从《入门套装》或官方免费快速入门规则开始，先跑《鬼屋》这类短本；建卡用官方预置角色，别一上来就算技能点。",
+      "chineseSupport": "有官方简体中文版本，中文模组、战报、视频、播客资料在中文圈最丰富，找团最容易。",
+      "official": {
+        "site": "https://www.chaosium.com/call-of-cthulhu-rpg/"
+      },
+      "stores": [
+        {
+          "label": "Chaosium 官网·入门套装",
+          "url": "https://www.chaosium.com/call-of-cthulhu-starter-set/",
+          "price": "$29.99",
+          "free": false,
+          "note": "含入门规则、四个剧本与预置角色，最省事的入坑方案"
+        },
+        {
+          "label": "Chaosium 官网·守秘人规则书",
+          "url": "https://www.chaosium.com/call-of-cthulhu-keeper-rulebook/",
+          "price": "$54.95",
+          "free": false,
+          "note": "完整核心规则（实体）；要 PDF 走 DTRPG 或 Chaosium 官网数字版"
+        },
+        {
+          "label": "Chaosium 官网·调查员手册",
+          "url": "https://www.chaosium.com/call-of-cthulhu-investigator-handbook/",
+          "price": "$44.95",
+          "free": false,
+          "note": "给玩家的那半本，团里只需要一本守秘人规则书，玩家可以只买这本或干脆不买"
+        }
+      ],
+      "files": [
+        {
+          "label": "免费快速入门规则（Quick-Start Rules）",
+          "url": "https://www.chaosium.com/call-of-cthulhu-quick-start/",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "含《鬼屋》完整剧本，跑第一团就够"
+        },
+        {
+          "label": "Doors to Darkness（新手向模组集）",
+          "url": "https://www.chaosium.com/doors-to-darkness/",
+          "type": "模组",
+          "price": "$34.95",
+          "free": false,
+          "note": "五个适合新守秘人的短本，买了能连跑一个月，不用自己设计"
+        },
+        {
+          "label": "Gateways to Terror（三篇入门剧本）",
+          "url": "https://www.chaosium.com/gateways-to-terror/",
+          "type": "模组",
+          "price": "$19.99",
+          "free": false,
+          "note": "每篇 1-2 小时、预置角色齐全，面团/展会一次性开团很合适"
+        }
+      ],
+      "community": [
+        {
+          "label": "Reddit r/callofcthulhu",
+          "url": "https://www.reddit.com/r/callofcthulhu/",
+          "lang": "en",
+          "note": "英文最大的 COC 讨论区"
+        },
+        {
+          "label": "Chaosium 官方论坛与 Discord",
+          "url": "https://www.chaosium.com/discord-and-forums/",
+          "lang": "en",
+          "note": "官方公告与规则问答的出处"
+        }
+      ],
+      "live": [
+        {
+          "id": "coc7-dtrpg",
+          "label": "DriveThruRPG 最新上架（COC 模组多在此首发）",
+          "url": "https://www.drivethrurpg.com/rss.php",
+          "kind": "rss",
+          "note": "按标题 cthulhu/call of cthulhu 过滤"
+        },
+        {
+          "id": "coc7-se",
+          "label": "RPG StackExchange 最新问题",
+          "url": "https://api.stackexchange.com/2.3/questions?site=rpg&sort=creation&order=desc&pagesize=30",
+          "kind": "discourse-json"
+        }
+      ],
+      "tags": [
+        "调查",
+        "恐怖",
+        "d100",
+        "入门首选",
+        "中文资料多"
+      ]
+    },
+    {
+      "id": "dnd5e",
+      "nameZh": "龙与地下城 5 版",
+      "nameEn": "Dungeons & Dragons 5th Edition",
+      "aliases": [
+        "D&D",
+        "DND",
+        "DND5E",
+        "5e",
+        "龙与地下城"
+      ],
+      "publisher": "Wizards of the Coast",
+      "publisherZh": "威世智",
+      "releaseYear": 2014,
+      "genre": "奇幻冒险 / 英雄史诗",
+      "dice": "d20 + 调整值对抗 DC；优势/劣势掷两枚 d20 取高/低",
+      "summary": "最主流的奇幻冒险系统：一队冒险者下地城、打怪、升级，规则给玩家的正反馈很直接。d20 + 加值对抗难度值，优势/劣势用一个简单机制覆盖了绝大多数情境加减。生态最大——官方模组、第三方战役、VTT 支持都最多，也最容易拉到新玩家。注意 2014 与 2024 两套规则并行，带团前先确认大家用哪版。",
+      "why": "玩家基数最大、找团最容易，官方战役书质量稳定，适合「想开长团但不想自己写世界」的 GM。",
+      "beginner": "先看免费的基础规则（Basic Rules），用官方预置角色跑《凡达林的失落矿坑》或《冰塔峰之龙》开场；第一次别自己写战役。",
+      "chineseSupport": "有官方简体中文核心三书与多本战役，中文第三方模组/视频极多；D&D Beyond 只有英文，中文数字工具以社区为主。",
+      "official": {
+        "site": "https://www.dndbeyond.com/"
+      },
+      "stores": [
+        {
+          "label": "D&D Beyond（官方数字平台）",
+          "url": "https://www.dndbeyond.com/",
+          "price": "以 D&D Beyond 页面为准",
+          "free": false,
+          "note": "官方数字规则书与角色卡，含免费基础规则"
+        },
+        {
+          "label": "DMs Guild（官方授权第三方商店）",
+          "url": "https://www.dmsguild.com/",
+          "price": "免费到 $20+ 不等",
+          "free": false,
+          "note": "大量社区模组与补充，免费/PWYW 很多"
+        }
+      ],
+      "files": [
+        {
+          "label": "基础规则（Basic Rules，免费）",
+          "url": "https://www.dndbeyond.com/sources/dnd/basic-rules-2014",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "四个基础种族/职业 + 核心判定，足够跑前几级"
+        },
+        {
+          "label": "免费规则合集（Free Rules）",
+          "url": "https://www.dndbeyond.com/sources/dnd/free-rules",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "新版免费规则入口，内容比 Basic Rules 更全，先确认与团里用的版本是否一致"
+        },
+        {
+          "label": "D&D Beyond 免费角色构建器（官方工具）",
+          "url": "https://www.dndbeyond.com/characters",
+          "type": "工具",
+          "price": "免费",
+          "free": true,
+          "note": "免费档能建角色、自动算熟练与法术位"
+        }
+      ],
+      "community": [
+        {
+          "label": "Reddit r/DnD",
+          "url": "https://www.reddit.com/r/DnD/",
+          "lang": "en",
+          "note": "最大的英文 D&D 社区（偏展示与二创），规则问答去 r/DMAcademy"
+        },
+        {
+          "label": "EN World 论坛",
+          "url": "https://www.enworld.org/forums/",
+          "lang": "en",
+          "note": "老牌 D&D 新闻/讨论站，新闻版块有稳定 RSS，是少数能机器抓的英文源"
+        }
+      ],
+      "live": [
+        {
+          "id": "dnd5e-enworld",
+          "label": "EN World 新闻（含 D&D/Pathfinder 行业消息）",
+          "url": "https://www.enworld.org/forums/news.3/index.rss",
+          "kind": "rss"
+        }
+      ],
+      "tags": [
+        "奇幻",
+        "d20",
+        "入门首选",
+        "生态最大",
+        "官方战役"
+      ]
+    },
+    {
+      "id": "pf2e",
+      "nameZh": "开拓者 2 版",
+      "nameEn": "Pathfinder Second Edition",
+      "aliases": [
+        "PF2",
+        "PF2E",
+        "开拓者",
+        "Pathfinder 2e"
+      ],
+      "publisher": "Paizo",
+      "publisherZh": "Paizo",
+      "releaseYear": 2019,
+      "genre": "高战术奇幻 / 制度化战斗",
+      "dice": "d20 + 熟练加值 vs DC，三级成功/大成功与四级失败制",
+      "summary": "规则更「工程化」的奇幻系统：三动作经济、每级都能选专长、成功/失败各分四级，战术深度明显高于 5e。规则全文免费（Archives of Nethys），想省钱又想玩有深度的战斗，这是最划算的选择。代价是选项多、术语密，新手容易在第一次车卡时迷路，建议直接用 Beginner Box。",
+      "why": "所有规则合法免费可查，团内规则争议少；喜欢战术、喜欢「每级都有得选」的玩家会被吸住。",
+      "beginner": "买/用《Beginner Box》（含预置角色与教学地城），跑完再进核心规则；查规则去 Archives of Nethys，比翻书快。",
+      "chineseSupport": "有第三方/社区中文规则与模组翻译，但不像 COC/D&D 有完整官方中文核心线；中文资料以社区整理为主。",
+      "official": {
+        "site": "https://paizo.com/pathfinder"
+      },
+      "stores": [
+        {
+          "label": "Paizo 官网·Beginner Box",
+          "url": "https://paizo.com/pathfinder/beginnerbox",
+          "price": "以 Paizo 官网定价为准",
+          "free": false,
+          "note": "教学向入门盒，含预置角色、逐步教学地城，是 PF2 最省心的起点"
+        },
+        {
+          "label": "Paizo 官网·Pathfinder 总入口",
+          "url": "https://paizo.com/pathfinder",
+          "price": "以 Paizo 官网定价为准",
+          "free": false,
+          "note": "核心书、冒险之路（Adventure Path）都在这里"
+        }
+      ],
+      "files": [
+        {
+          "label": "Archives of Nethys（免费规则全文）",
+          "url": "https://2e.aonprd.com/",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "官方授权（OGL/ORC）的完整规则数据库，跑团时当查询器用"
+        },
+        {
+          "label": "Pathfinder Beginner Box（教学入门盒）",
+          "url": "https://paizo.com/pathfinder/beginnerbox",
+          "type": "免费快速入门",
+          "price": "以 Paizo 官网定价为准",
+          "free": false,
+          "note": "不是免费，但它是「一小时教会全桌」的产品，比读核心书快得多"
+        }
+      ],
+      "community": [
+        {
+          "label": "Paizo 官方论坛",
+          "url": "https://paizo.com/community",
+          "lang": "en",
+          "note": "官方规则问答（Rules Questions）版块是判定的准绳"
+        },
+        {
+          "label": "EN World 论坛",
+          "url": "https://www.enworld.org/forums/",
+          "lang": "en",
+          "note": "英文第三方讨论多，且有稳定 RSS 可抓"
+        }
+      ],
+      "live": [
+        {
+          "id": "pf2e-paizo",
+          "label": "Paizo 官方博客（JSON Feed）",
+          "url": "https://paizo.com/blog/?feed=json",
+          "kind": "rss",
+          "note": "新品与 errata 公告都在"
+        }
+      ],
+      "tags": [
+        "奇幻",
+        "d20",
+        "战术",
+        "规则免费",
+        "进阶"
+      ]
+    },
+    {
+      "id": "delta-green",
+      "nameZh": "三角洲绿",
+      "nameEn": "Delta Green",
+      "aliases": [
+        "DG",
+        "Delta Green RPG",
+        "三角洲绿"
+      ],
+      "publisher": "Arc Dream Publishing",
+      "publisherZh": "Arc Dream Publishing",
+      "releaseYear": 2016,
+      "genre": "现代都市阴谋恐怖 / 军事惊悚",
+      "dice": "d100 检定（COC 血统），但战斗与压力机制更硬",
+      "summary": "你是拿着政府预算追查超自然事件的边缘特工：现代背景、保密等级、上级可能比怪物更危险。规则是 d100 系统（COC 的近亲），但把「战斗、压力、关系网」写得更冷更狠，团很容易走向组织阴谋与个人崩溃。氛围极其压抑、写实，适合喜欢《真探》+《X 档案》黑色路线的桌。",
+      "why": "想要 COC 的调查手感但更现代、更黑、更有组织阴谋感，DG 是标准答案；官方免费入门给得很实在。",
+      "beginner": "先下免费的《Need to Know》快速入门（含完整模组 Last Things Last），跑完一局再决定要不要买守秘人手册。",
+      "chineseSupport": "无官方中文规则书；中文圈有社区翻译与战报，跑团需要自备英文规则或依赖 KP 带。",
+      "official": {
+        "site": "https://www.delta-green.com/"
+      },
+      "stores": [
+        {
+          "label": "Arc Dream 官方店·Agent's Handbook",
+          "url": "https://shop.arcdream.com/products/delta-green-agents-handbook",
+          "price": "¥271.00",
+          "free": false,
+          "note": "玩家侧规则（不含怪物情报）"
+        },
+        {
+          "label": "Arc Dream 官方店·Handler's Guide",
+          "url": "https://shop.arcdream.com/products/delta-green-handlers-guide-hardback",
+          "price": "¥406.00",
+          "free": false,
+          "note": "守秘人侧：组织历史、怪物与造物；开团真正必需的那本"
+        }
+      ],
+      "files": [
+        {
+          "label": "Need to Know（免费快速入门 + 模组 Last Things Last）",
+          "url": "https://www.delta-green.com/start-here/",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "官方 start-here 页给出的免费规则，含一个完整开团模组"
+        },
+        {
+          "label": "Need to Know 印刷小册",
+          "url": "https://shop.arcdream.com/products/delta-green-need-to-know-booklet-only",
+          "type": "免费快速入门",
+          "price": "¥136.00（印刷版；PDF 免费）",
+          "free": true,
+          "note": "内容与免费 PDF 相同，买印刷版是为了面团方便；先下 PDF 试，再决定要不要实体"
+        }
+      ],
+      "community": [
+        {
+          "label": "Delta Green 官网（公告 / Fairfield Project）",
+          "url": "https://www.delta-green.com/",
+          "lang": "en",
+          "note": "公告、支持材料与社区项目入口都在这，官方更新频率不高但准确"
+        },
+        {
+          "label": "Reddit r/DeltaGreenRPG",
+          "url": "https://www.reddit.com/r/DeltaGreenRPG/",
+          "lang": "en",
+          "note": "英文讨论最活跃处（模组推荐、判定争议）"
+        }
+      ],
+      "live": [
+        {
+          "id": "dg-shop",
+          "label": "Arc Dream 官方店商品目录（Shopify JSON）",
+          "url": "https://shop.arcdream.com/products.json?limit=250",
+          "kind": "html"
+        }
+      ],
+      "tags": [
+        "现代",
+        "恐怖",
+        "d100",
+        "阴谋",
+        "军事",
+        "免费入门"
+      ]
+    },
+    {
+      "id": "blades-in-the-dark",
+      "nameZh": "暗夜刀锋",
+      "nameEn": "Blades in the Dark",
+      "aliases": [
+        "BitD",
+        "Blades",
+        "暗夜刀锋"
+      ],
+      "publisher": "Evil Hat Productions",
+      "publisherZh": "Evil Hat Productions",
+      "releaseYear": 2017,
+      "genre": "蒸汽朋克犯罪 / 叙事驱动（Forged in the Dark）",
+      "dice": "d6 骰池，取最高值：6 成功 / 4-5 部分成功 / 1-3 失败；可花 Stress 推骰",
+      "summary": "一伙罪犯在鬼魅横行的工业城市里抢地盘：每次行动都是「先说要做什么，再决定用哪种手段」，用 d6 骰池判结果，4-5 的部分成功会立刻把局面推向更麻烦的方向。核心创新是「闪回」——允许玩家事后补叙准备过程，省掉大量计划时间；还有帮派经营、Stress/创伤与 Clock 倒计时。叙事权很分散，GM 更像裁判而非编剧。",
+      "why": "受够了「开会两小时规划抢劫」的桌，BitD 的闪回机制能把节奏拉回来；也适合想少准备、多即兴的 GM。",
+      "beginner": "直接从官方 SRD 网站读规则（免费全文），用《War in Crow's Foot》这类现成开局跑一局；别急着改房规，先跑通 Score/Downtime 的循环。",
+      "chineseSupport": "无官方中文；中文圈有社区翻译与视频讲解，规则全文可免费读，语言门槛主要在术语。",
+      "official": {
+        "site": "https://bladesinthedark.com/"
+      },
+      "stores": [
+        {
+          "label": "Evil Hat 官方店",
+          "url": "https://evilhat.com/product/blades-in-the-dark/",
+          "price": "以 Evil Hat 官网定价为准",
+          "free": false,
+          "note": "实体 + PDF 捆绑"
+        }
+      ],
+      "files": [
+        {
+          "label": "Blades in the Dark 官方 SRD（免费规则全文）",
+          "url": "https://bladesinthedark.com/",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "官方认可的完整规则站，跑团/写扩展都在这里查，是「先试后买」的零成本入口"
+        }
+      ],
+      "community": [
+        {
+          "label": "Reddit r/bladesinthedark",
+          "url": "https://www.reddit.com/r/bladesinthedark/",
+          "lang": "en",
+          "note": "英文社区（房规、hacks、实际跑团汇报）"
+        },
+        {
+          "label": "官方 SRD 站·素材与扩展索引",
+          "url": "https://bladesinthedark.com/",
+          "lang": "en",
+          "note": "同一站里还有第三方 hack 与素材指引，想玩 FitD 家族先看这页"
+        }
+      ],
+      "live": [],
+      "tags": [
+        "叙事",
+        "犯罪",
+        "骰池",
+        "Forged in the Dark",
+        "规则免费"
+      ]
+    },
+    {
+      "id": "cyberpunk-red",
+      "nameZh": "赛博朋克 RED",
+      "nameEn": "Cyberpunk RED",
+      "aliases": [
+        "CPR",
+        "Cyberpunk Red",
+        "赛博朋克红"
+      ],
+      "publisher": "R. Talsorian Games",
+      "publisherZh": "R. Talsorian Games",
+      "releaseYear": 2020,
+      "genre": "赛博朋克 / 都市动作",
+      "dice": "d10 + 技能与属性（爆炸骰：掷 10 再加掷，掷 1 则减掷）",
+      "summary": "《赛博朋克 2077》时间线之前的桌面规则：雇佣兵、黑客、街头帮派，在夜之城的废墟上接活。d10 + 技能对抗 DV，爆炸骰让每次判定都有一点戏剧性；战斗致命，一颗子弹就可能改写角色。设定与 2077 共享世界观，玩过游戏的玩家进场很快，但系统本身偏传统、表格密。",
+      "why": "想跑夜之城、想让玩家真的怕枪，RED 是最直接的官方选择，和 2077 的设定联动是最大卖点。",
+      "beginner": "用 Jumpstart Kit（含简化规则与预置角色）跑一局；完整规则先借 PDF 通读战斗与网络潜入两章，别一上来开长团。",
+      "chineseSupport": "有第三方中文翻译/社区整理，无完整官方中文核心线；中文团以民间翻译与 KP 带读为主。",
+      "official": {
+        "site": "https://rtalsoriangames.com/cyberpunk/"
+      },
+      "stores": [
+        {
+          "label": "R. Talsorian 官网·Cyberpunk RED",
+          "url": "https://rtalsoriangames.com/cyberpunk/",
+          "price": "以官网为准",
+          "free": false
+        },
+        {
+          "label": "Talsorian Store·Jumpstart Kit 数字版",
+          "url": "https://talsorianstore.com/products/cyberpunk-red-jumpstart-kit-digital-pdf",
+          "price": "以 Talsorian Store 为准",
+          "free": false,
+          "note": "入门首选，含简化规则+预置角色+入门冒险"
+        }
+      ],
+      "files": [
+        {
+          "label": "Cyberpunk RED 免费入门（Easy Mode）",
+          "url": "https://rtalsoriangames.com/cyberpunk/",
+          "type": "免费快速入门",
+          "price": "免费",
+          "free": true,
+          "note": "官方曾发布免费的 Easy Mode 入门简版"
+        },
+        {
+          "label": "Jumpstart Kit（入门盒数字版）",
+          "url": "https://talsorianstore.com/products/cyberpunk-red-jumpstart-kit-digital-pdf",
+          "type": "免费快速入门",
+          "price": "以 Talsorian Store 为准",
+          "free": false,
+          "note": "不是免费，但含简化规则与完整入门冒险，是「先跑一局再买核心书」的路径"
+        }
+      ],
+      "community": [
+        {
+          "label": "R. Talsorian 官网（公告 / 下载）",
+          "url": "https://rtalsoriangames.com/cyberpunk/",
+          "lang": "en",
+          "note": "官方公告与角色表下载入口，更新不频繁但权威"
+        },
+        {
+          "label": "Reddit r/cyberpunkred",
+          "url": "https://www.reddit.com/r/cyberpunkred/",
+          "lang": "en",
+          "note": "英文社区（房规、网络潜入争议、模组推荐）"
+        }
+      ],
+      "live": [],
+      "tags": [
+        "赛博朋克",
+        "d10",
+        "致命战斗",
+        "夜之城",
+        "设定联动"
+      ]
+    },
+    {
+      "id": "mothership",
+      "nameZh": "母舰",
+      "nameEn": "Mothership",
+      "aliases": [
+        "Mothership RPG",
+        "母舰",
+        "MOSH"
+      ],
+      "publisher": "Tuesday Knight Games",
+      "publisherZh": "Tuesday Knight Games",
+      "releaseYear": 2018,
+      "genre": "科幻恐怖 / 太空生存（OSR 风格）",
+      "dice": "d100 检定（越接近 100 越糟），属性/技能/豁免三线；压力与恐慌系统",
+      "summary": "《异形》式的太空恐怖：你们是货船/矿站上的普通人，船上有东西，救援不会来。规则是 d100 系统，强调资源稀缺、死亡随机（角色可能被一击带走），并把「压力值」做成会引发恐慌的机制。界面设计（小册子、表格排版）本身是卖点，上手快、开团成本低，是近年最受欢迎的独立恐怖系统之一。",
+      "why": "想开一局「两小时吓死人」的短团，Mothership 的零级规则 + 一堆独立模组几乎是现成方案。",
+      "beginner": "从《Player's Survival Guide》或免费的老版 0e 规则入门，配一个官方/第三方的零级模组（如 Another Bug Hunt）跑单次团；别一上来开长战役。",
+      "chineseSupport": "无官方中文；中文圈有社区翻译与视频实测，跑团多靠 KP 自译，术语量不大。",
+      "official": {
+        "site": "https://www.tuesdayknightgames.com/"
+      },
+      "stores": [
+        {
+          "label": "TKG 官方店·Player's Survival Guide",
+          "url": "https://www.tuesdayknightgames.com/products/mothership-players-survival-guide",
+          "price": "¥102.00",
+          "free": false,
+          "note": "玩家侧小册"
+        },
+        {
+          "label": "TKG 官方店·Warden's Operations Manual",
+          "url": "https://www.tuesdayknightgames.com/products/mothership-wardens-operations-manual",
+          "price": "¥136.00",
+          "free": false,
+          "note": "守秘人（Warden）侧：判定细则、怪物、开团指导"
+        },
+        {
+          "label": "TKG 官方店·Core Set（两册 + 屏风）",
+          "url": "https://www.tuesdayknightgames.com/products/mothership-core-set",
+          "price": "¥399.00",
+          "free": false,
+          "note": "想一次买齐就选这个；Deluxe Set 更贵（含额外东西，按需）"
+        }
+      ],
+      "files": [
+        {
+          "label": "Player's Survival Guide（1e 玩家手册）",
+          "url": "https://www.tuesdayknightgames.com/products/mothership-players-survival-guide",
+          "type": "核心书",
+          "price": "¥102.00",
+          "free": false,
+          "note": "玩家只需要这一本；PDF 版同页可选，价格以商品页为准"
+        },
+        {
+          "label": "Warden's Operations Manual（守秘人手册）",
+          "url": "https://www.tuesdayknightgames.com/products/mothership-wardens-operations-manual",
+          "type": "核心书",
+          "price": "¥136.00",
+          "free": false,
+          "note": "带团必需；新手最容易漏买的一本"
+        },
+        {
+          "label": "Another Bug Hunt（新手向入门冒险）",
+          "url": "https://www.tuesdayknightgames.com/products/another-bug-hunt",
+          "type": "模组",
+          "price": "以商品页为准",
+          "free": false
+        }
+      ],
+      "community": [
+        {
+          "label": "Tuesday Knight Games 官网",
+          "url": "https://www.tuesdayknightgames.com/",
+          "lang": "en",
+          "note": "公告、模组上架、Discord 入口都在这里"
+        },
+        {
+          "label": "Reddit r/mothershiprpg",
+          "url": "https://www.reddit.com/r/mothershiprpg/",
+          "lang": "en",
+          "note": "英文社区（模组推荐、判定房规）"
+        }
+      ],
+      "live": [
+        {
+          "id": "mosh-shop",
+          "label": "TKG 官方店商品目录（Shopify JSON）",
+          "url": "https://www.tuesdayknightgames.com/products.json?limit=250",
+          "kind": "html"
+        }
+      ],
+      "tags": [
+        "科幻",
+        "恐怖",
+        "d100",
+        "OSR",
+        "单次团友好",
+        "独立出版"
+      ]
+    },
+    {
+      "id": "fist-ultra",
+      "nameZh": "FIST Ultra",
+      "nameEn": "FIST: Ultra Edition",
+      "aliases": [
+        "FIST",
+        "FIST Ultra",
+        "FIST Ultra Edition"
+      ],
+      "publisher": "CLAYMORE",
+      "publisherZh": "CLAYMORE（独立出版）",
+      "genre": "超自然冷战 / 雇佣兵动作（黑色幽默）",
+      "summary": "一群有超能力的雇佣兵在冷战阴影里接脏活：灵感来自《合金装备》《A 小队》这类「荒诞又硬派」的军事题材。规则轻、角色靠随机表生成（职业 + 特长），一局就能上手，适合即兴开团与整活。与《三角机构》的中文联动扩展《庄家优势》正在内测，是中文圈近期关注度上升的原因之一。",
+      "why": "想跑「超能力雇佣兵黑色喜剧」又不想啃厚规则，FIST 的随机角色表能五分钟开团。",
+      "beginner": "先看 BO3 论坛的中文规则教学帖，再找人带一局单次团；角色是随机表出的，别提前写背景故事。",
+      "chineseSupport": "无官方中文版；BO3 论坛有中文规则教学（《FIST 规则基础教学·特工篇》）与联动扩展内测帖，中文资料以社区为主。",
+      "official": {
+        "site": "https://www.worldchamp.io/store/fistultra"
+      },
+      "stores": [
+        {
+          "label": "World Champ Game Co 分销页",
+          "url": "https://www.worldchamp.io/store/fistultra",
+          "price": "$35.00",
+          "free": false,
+          "note": "CLAYMORE 自己的 claymore.games 目前只显示 Coming"
+        },
+        {
+          "label": "DriveThruRPG·FIST Ultra Edition",
+          "url": "https://www.drivethrurpg.com/en/product/306921/fist-ultra-edition",
+          "price": "以 DTRPG 页面为准",
+          "free": false,
+          "note": "PDF 渠道"
+        }
+      ],
+      "files": [
+        {
+          "label": "FIST Ultra Edition（核心书）",
+          "url": "https://www.drivethrurpg.com/en/product/306921/fist-ultra-edition",
+          "type": "核心书",
+          "price": "以 DTRPG 页面为准",
+          "free": false,
+          "note": "核心规则就这一本，DTRPG 与分销店都有；价格渠道不同，别报死数字"
+        },
+        {
+          "label": "《庄家优势》——三角机构 × FIST Ultra 联动扩展（内测）",
+          "url": "https://forum.bo3studio.com/d/87-shou-rong-ku-da-tu-xi-san-jiao-ji-gou-x-fist-ultralian-dong-kuo-zhan-zhuang-jia-you-shi-nei-ce-kai-qi",
+          "type": "扩展",
+          "price": "未公开（内测中）",
+          "free": false,
+          "note": "尚未公开发售，属于内测招募阶段"
+        }
+      ],
+      "community": [
+        {
+          "label": "BO3 论坛·FIST 规则基础教学（特工篇）",
+          "url": "https://forum.bo3studio.com/d/137-fistgui-ze-ji-chu-jiao-xue-te-gong-pian",
+          "lang": "cn",
+          "note": "想用中文带 FIST 从这帖开始"
+        },
+        {
+          "label": "BO3 论坛（三角机构 x FIST 联动讨论）",
+          "url": "https://forum.bo3studio.com/",
+          "lang": "cn",
+          "note": "联动扩展内测公告与讨论都在 BO3 论坛，中文信息主要来源"
+        }
+      ],
+      "live": [],
+      "tags": [
+        "超自然",
+        "冷战",
+        "雇佣兵",
+        "规则轻",
+        "中文联动",
+        "整活"
+      ]
+    },
+    {
+      "id": "vaesen",
+      "nameZh": "妖灵",
+      "nameEn": "Vaesen: Nordic Horror Roleplaying",
+      "aliases": [
+        "Vaesen",
+        "妖灵",
+        "北欧恐怖"
+      ],
+      "publisher": "Free League Publishing",
+      "publisherZh": "Free League Publishing（瑞典）",
+      "releaseYear": 2020,
+      "genre": "北欧民俗恐怖 / 调查",
+      "dice": "d6 骰池（Year Zero 引擎）：6 成功，可重掷与「推骰」换代价",
+      "summary": "19 世纪的北欧乡村，你是能看见「妖灵」的少数人，要在神话与现代化之间做调查与抉择。用 Year Zero 引擎的 d6 骰池，判定直观、可以冒险重掷换代价；恐怖感来自民俗细节与「你也许不该揭开」的伦理困境，而不是跳吓。美术与设定书质量是 Free League 的招牌，适合想要慢节奏氛围团的桌。",
+      "why": "想跑有文化质感、偏调查与氛围的恐怖团，Vaesen 的北欧民俗设定在同类里几乎独一份。",
+      "beginner": "用 Starter Set 入门（含简化规则、预置角色、完整案件），别一开始就自己写案件；规则核心就是 d6 骰池 + 推骰。",
+      "chineseSupport": "无官方中文；中文圈翻译与战报较少，跑团基本需要 KP 自备英文材料。",
+      "official": {
+        "site": "https://freeleaguepublishing.com/games/vaesen/"
+      },
+      "stores": [
+        {
+          "label": "Free League 官方店·Vaesen Starter Set",
+          "url": "https://freeleaguepublishing.com/shop/vaesen-2/starter-set/",
+          "price": "以 Free League 商店为准",
+          "free": false,
+          "note": "入门首选（含案件与预置角色）"
+        }
+      ],
+      "files": [
+        {
+          "label": "Vaesen 核心规则（官方产品页）",
+          "url": "https://freeleaguepublishing.com/games/vaesen/",
+          "type": "核心书",
+          "price": "以 Free League 商店为准",
+          "free": false,
+          "note": "官方产品页（含设定与扩展示意）"
+        },
+        {
+          "label": "Vaesen Starter Set（入门盒）",
+          "url": "https://freeleaguepublishing.com/shop/vaesen-2/starter-set/",
+          "type": "免费快速入门",
+          "price": "以 Free League 商店为准",
+          "free": false,
+          "note": "严格说不是免费，但是最便宜的「能直接开一局」路径，含完整案件"
+        }
+      ],
+      "community": [
+        {
+          "label": "Free League 官网（公告 / 免费下载区）",
+          "url": "https://freeleaguepublishing.com/",
+          "lang": "en",
+          "note": "官方公告与各系统免费材料（角色表、快速入门）入口"
+        },
+        {
+          "label": "Reddit r/VaesenRPG",
+          "url": "https://www.reddit.com/r/VaesenRPG/",
+          "lang": "en",
+          "note": "英文社区（案件推荐、判读民俗设定）"
+        }
+      ],
+      "live": [],
+      "tags": [
+        "民俗",
+        "恐怖",
+        "d6 骰池",
+        "Year Zero",
+        "氛围向"
+      ]
+    }
+  ]
+}

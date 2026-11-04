@@ -1,0 +1,245 @@
+{
+  "updatedAt": "2026-10-31",
+  "note": "系统选型参考。发行商与官网链接已核对于 2026-10-31；中文支持情况为定性描述（官方中文/社区汉化/资料多寡），具体版本与授权请以发行商与国内代理公告为准。未收录无法核实官网链接的系统（如 Trail of Cthulhu 官方站点对自动抓取返回 404，已略去以免给出错误链接）。",
+  "systems": [
+    {
+      "id": "coc7",
+      "nameZh": "克苏鲁的呼唤 7版",
+      "nameEn": "Call of Cthulhu 7th Edition",
+      "publisher": "Chaosium",
+      "style": "调查恐怖 / 1920年代与近代",
+      "difficulty": "新手友好",
+      "tagline": "你是普通人，面对不该存在的东西，最好的结局往往是活着回来。",
+      "intro": "以 d100 为核心的调查恐怖游戏，重点在查线索、拼真相、然后在崩溃前做选择。战斗很致命，正面硬拼通常不是答案；理智值（SAN）是第二套生命值。7 版把规则写得很清楚，判定统一，是中文圈最主流的跑团系统。",
+      "beginnerPath": "从《入门套装》或官方免费快速入门规则开始，先跑《鬼屋》这类短剧本；建卡可以用官方预置角色，别一上来就自己算计技能点。",
+      "chineseSupport": "有官方简体中文版本，中文模组、战报、视频资料在中文圈最丰富，找团最容易。",
+      "url": "https://www.chaosium.com/call-of-cthulhu-rpg/",
+      "tags": [
+        "调查",
+        "恐怖",
+        "d100",
+        "入门首选",
+        "中文资料多"
+      ]
+    },
+    {
+      "id": "dnd5e",
+      "nameZh": "龙与地下城 5版",
+      "nameEn": "Dungeons & Dragons 5th Edition",
+      "publisher": "Wizards of the Coast",
+      "style": "奇幻冒险 / 英雄史诗",
+      "difficulty": "新手友好",
+      "tagline": "一队冒险者、一张地城地图，掷 d20 决定你有多英雄。",
+      "intro": "最广为人知的奇幻 TRPG，核心是 d20 + 调整值对抗难度值。规则宽松、容错高，战斗与探索节奏明快；官方战役书从 1 级一路写到高等级。2024 年起官方推出规则修订版，与旧版大体兼容但细节有调整。",
+      "beginnerPath": "用《新手套装》或《精华套装》起步，跑《凡达林的失落矿坑》；D&D Beyond 上有基础规则与预置角色可以免费看。",
+      "chineseSupport": "核心规则书有官方简体中文版；新版本与部分补充书中文更新较慢，社区常用英文原文配汉化资料。",
+      "url": "https://www.dndbeyond.com/",
+      "tags": [
+        "奇幻",
+        "d20",
+        "战斗",
+        "入门友好",
+        "玩家基数大"
+      ]
+    },
+    {
+      "id": "pf2e",
+      "nameZh": "开拓者 第二版",
+      "nameEn": "Pathfinder Second Edition",
+      "publisher": "Paizo",
+      "style": "高战术奇幻 / 规则精密",
+      "difficulty": "进阶",
+      "tagline": "每个选择都有代价，每场战斗都是一道战术题。",
+      "intro": "d20 体系里规则最严谨的一支：三动作回合、清晰的数值成长、大量可选专长。战斗深度高，团队配合有明确分工。规则量大是双刃剑——上手更慢，但熟了之后判定争议极少。",
+      "beginnerPath": "务必从《初学者的盒子》（Beginner Box）开始，它会一步步教规则；之后接短篇冒险，再进冒险之路（Adventure Path）。",
+      "chineseSupport": "无官方中文，主要靠社区汉化与中文 wiki；国内跑 PF2e 的团相对少，找团比 COC/D&D 难。",
+      "url": "https://paizo.com/pathfinder",
+      "tags": [
+        "奇幻",
+        "战术",
+        "规则严谨",
+        "d20",
+        "进阶"
+      ]
+    },
+    {
+      "id": "dg",
+      "nameZh": "三角洲绿",
+      "nameEn": "Delta Green",
+      "publisher": "Arc Dream Publishing",
+      "style": "现代阴谋 / 克苏鲁恐怖",
+      "difficulty": "进阶",
+      "tagline": "你是政府的秘密特工，你的工作是把不该存在的东西处理掉——包括你自己。",
+      "intro": "COC 的近亲但更黑：玩家是见不得光的特工，一边处理神话事件，一边应付官僚、谎言和同僚。规则用 d100，但把“关系、掩护身份、心理创伤”做成了系统。基调偏冷硬，适合喜欢现代背景与阴谋叙事的团。",
+      "beginnerPath": "官网 Start Here 页可免费下载《Delta Green: Need to Know》（精简规则 + 预置特工 + 入门剧本《Last Things Last》），跑一遍就知道合不合口味。",
+      "chineseSupport": "无官方中文，中文圈靠社区翻译，跑的人不多但评价很高。",
+      "url": "https://www.delta-green.com/",
+      "tags": [
+        "现代",
+        "阴谋",
+        "克苏鲁",
+        "特工",
+        "冷硬"
+      ]
+    },
+    {
+      "id": "cyberpunk-red",
+      "nameZh": "赛博朋克 RED",
+      "nameEn": "Cyberpunk RED",
+      "publisher": "R. Talsorian Games",
+      "style": "赛博朋克 / 街头生存",
+      "difficulty": "中等",
+      "tagline": "在夜之城，你卖的每一件义体都在告诉你：身体是租来的。",
+      "intro": "《赛博朋克 2077》世界观的前传时间线（2045 年）。核心是 d10 + 属性 + 技能的判定，战斗与网络入侵都有独立子系统。风格强烈：街头、帮派、企业阴谋与一次性的人生。",
+      "beginnerPath": "先用免费的《Easy Mode》试水，再买《启程包》（Jumpstart Kit）带预置角色开团，最后才上核心规则书。",
+      "chineseSupport": "中文资料以社区翻译与视频为主，官方中文情况以发行商公告为准；国内团数量中等。",
+      "url": "https://rtalsoriangames.com/cyberpunk/",
+      "tags": [
+        "赛博朋克",
+        "科幻",
+        "街头",
+        "风格强烈"
+      ]
+    },
+    {
+      "id": "blades-in-the-dark",
+      "nameZh": "暗黑刀锋",
+      "nameEn": "Blades in the Dark",
+      "publisher": "Evil Hat Productions",
+      "style": "犯罪团伙 / 维多利亚哥特奇幻",
+      "difficulty": "中等",
+      "tagline": "你们是一伙贼，每次行动都要在“干得漂亮”和“活得下去”之间选。",
+      "intro": "玩家扮演一个犯罪团伙，在城市里抢地盘、接活、还债。核心创新是“闪回”机制（可以事后补叙准备动作）与进度钟（用钟面推进长期目标与威胁）。规则鼓励玩家主导叙事，KP 少做预写。",
+      "beginnerPath": "从《War in Crow's Foot》这类官方入门剧本开始；先跑一次“行动 + 结算”的完整循环就懂了。",
+      "chineseSupport": "无官方中文，社区有汉化与中文团，规则讲解视频不少。",
+      "url": "https://www.evilhat.com/",
+      "tags": [
+        "犯罪",
+        "哥特",
+        "叙事驱动",
+        "进度钟",
+        "创新机制"
+      ]
+    },
+    {
+      "id": "fate-core",
+      "nameZh": "命运核心",
+      "nameEn": "Fate Core",
+      "publisher": "Evil Hat Productions",
+      "style": "通用规则 / 叙事优先",
+      "difficulty": "中等",
+      "tagline": "规则不写你能做什么，只写你怎么把故事讲得更好。",
+      "intro": "通用系统，用“方面（Aspect）+ 命运点”驱动：角色、场景、道具都可以带标签，花命运点就能让标签影响剧情。判定用 4dF（骰子结果 -4 到 +4）。适合重视角色关系与叙事的团，任何题材都能套。",
+      "beginnerPath": "Fate SRD 官方免费公开全文，先读规则再跑一个两小时短团；用官方《Fate 加速版》更轻。",
+      "chineseSupport": "无正式官方中文，社区有汉化与中文讲解；国内跑 Fate 的团偏少。",
+      "url": "https://fate-srd.com/",
+      "tags": [
+        "通用",
+        "叙事",
+        "轻规则",
+        "免费公开",
+        "4dF"
+      ]
+    },
+    {
+      "id": "mothership",
+      "nameZh": "母舰",
+      "nameEn": "Mothership",
+      "publisher": "Tuesday Knight Games",
+      "style": "科幻恐怖 / 太空生存",
+      "difficulty": "新手友好",
+      "tagline": "你的船在深空里，船上有东西，而你没有足够的氧气。",
+      "intro": "太空恐怖专用系统，规则轻、判定快（d100 系），重点在压力、恐慌与资源管理。“恐慌检定”代替了传统理智值。官方配套大量免费/低价的一页式模组，非常适合临时开一场。",
+      "beginnerPath": "先读官方免费的《Player's Survival Guide》规则概要，再跑一份一页式短团（社区与官方都有大量一页团材料）。",
+      "chineseSupport": "无官方中文，社区汉化近年增多；中文团以短团、一次性团为主。",
+      "url": "https://www.tuesdayknightgames.com/",
+      "tags": [
+        "科幻",
+        "恐怖",
+        "轻规则",
+        "太空",
+        "短团友好"
+      ]
+    },
+    {
+      "id": "sword-world",
+      "nameZh": "剑世界",
+      "nameEn": "Sword World",
+      "publisher": "Group SNE",
+      "style": "日式奇幻 / 轻快冒险",
+      "difficulty": "新手友好",
+      "tagline": "日式奇幻的标准答案：小队、委托、成长，一路打到魔王。",
+      "intro": "日本最有影响力的本土 TRPG，用 2d6 判定，规则轻快、成长爽快，配套大量官方剧本与世界观（剑世界 2.5 是最常见的版本）。风格接近日式奇幻动画，适合喜欢轻快冒险与角色养成的团。",
+      "beginnerPath": "找一份 2.5 版入门规则与官方入门剧本，用预置角色先跑一次；中文圈以翻译组的资料为主。",
+      "chineseSupport": "官方仅日文，中文靠社区翻译与中文维基；国内跑的人不多但资料在持续积累。",
+      "url": "https://www.groupsne.co.jp/",
+      "tags": [
+        "日式奇幻",
+        "2d6",
+        "轻快",
+        "成长",
+        "官方剧本多"
+      ]
+    },
+    {
+      "id": "alien-rpg",
+      "nameZh": "异形 RPG",
+      "nameEn": "Alien RPG",
+      "publisher": "Free League Publishing",
+      "style": "科幻恐怖 / 电影化叙事",
+      "difficulty": "中等",
+      "tagline": "在太空里没人能听见你尖叫，但你能听见它。",
+      "intro": "基于《异形》电影宇宙，用 Year Zero 引擎（一堆 d6、6 算成功）。规则强调压力骰、隐藏议程与“电影式”结构，非常适合跑一次性恐怖团。官方剧本多为电影式短篇战役。",
+      "beginnerPath": "先跑官方入门剧本（如《Chariot of the Gods》），用预置角色；压力骰规则读一遍就能上手。",
+      "chineseSupport": "中文资料较少，主要靠社区翻译与视频；国内团不多。",
+      "url": "https://freeleaguepublishing.com/",
+      "tags": [
+        "科幻",
+        "恐怖",
+        "电影化",
+        "d6池",
+        "一次性团"
+      ]
+    },
+    {
+      "id": "ironsworn",
+      "nameZh": "铁誓",
+      "nameEn": "Ironsworn",
+      "publisher": "Shawn Tomkin",
+      "style": "无 GM 单人/协作 / 黑暗奇幻",
+      "difficulty": "中等",
+      "tagline": "没有 KP，也能一个人把冒险跑完。",
+      "intro": "为单人、双人无 GM、或小团体设计的免费奇幻系统。用“誓言”驱动剧情，掷骰后由“行动骰 vs 挑战骰”决定结果，并鼓励用随机表自己生成世界。适合找不到团、或想练叙事的人。",
+      "beginnerPath": "规则书免费下载，先按官方教程跑一小段单人流程；配一个骰子机器人与笔记就能玩。",
+      "chineseSupport": "规则免费、英文原版易得，社区有部分中文翻译与讲解；国内玩家以单人跑为主。",
+      "url": "https://ironswornrpg.com/",
+      "tags": [
+        "单人",
+        "无GM",
+        "免费",
+        "黑暗奇幻",
+        "自驱叙事"
+      ]
+    },
+    {
+      "id": "monster-of-the-week",
+      "nameZh": "每周怪物",
+      "nameEn": "Monster of the Week",
+      "publisher": "Evil Hat Productions",
+      "style": "现代猎奇 / 单元剧",
+      "difficulty": "新手友好",
+      "tagline": "每集一个怪物，每集都要有人受伤，然后下集继续。",
+      "intro": "PbtA 体系里最像美剧的一支：玩家扮演猎人，每场团解决一个怪物事件。规则用 2d6 分档（10+ 成功、7-9 成功但有代价），几乎没有战斗轮，叙事流畅，非常适合短团与新人。",
+      "beginnerPath": "先跑官方给的一集入门剧本；理解“10+/7-9/6-”三档结果就能开团。",
+      "chineseSupport": "无官方中文，社区有汉化与中文团；PbtA 类系统中文资料整体偏少。",
+      "url": "https://www.evilhat.com/",
+      "tags": [
+        "现代",
+        "猎奇",
+        "PbtA",
+        "单元剧",
+        "新手友好"
+      ]
+    }
+  ]
+}

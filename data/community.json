@@ -1,0 +1,303 @@
+{
+  "updatedAt": "2026-11-01",
+  "note": "国内外跑团社区与渠道清单。链接核对于 2026-10-31：标注“有反爬防护”的站点对自动抓取返回 403/超时，属站点防护而非链接失效，浏览器访问正常。Discord/QQ 群类入口只给官方公开入口，不编造邀请码。 2026-11-01 补充：三角机构中文主社区（三局两胜 BO3 论坛）、骰子国度讨论区、小店/播客/英文站与「本机不可达，仅给链接」标注。 2026-11-01 补充：三角机构中文主社区（三局两胜 BO3 论坛）、骰子国度讨论区、小店/播客/英文站与「本机不可达，仅给链接」标注。 2026-11-01 补充：三角机构中文主社区（三局两胜 BO3 论坛）、骰子国度讨论区、小店/播客/英文站与「本机不可达，仅给链接」标注。",
+  "channels": [
+    {
+      "id": "dicecho",
+      "name": "骰子国度 Dicecho",
+      "kind": "数据库",
+      "region": "cn",
+      "url": "https://www.dicecho.com/scenario",
+      "desc": "中文圈最大的 TRPG 模组库与一站式社区，可按系统、人数、时长、语言筛选模组，也能看评分与评论。",
+      "note": "找中文模组、看别人怎么评一个本的首选；部分模组页会给原作者的授权与下载方式，注意遵守作者授权。"
+    },
+    {
+      "id": "trow",
+      "name": "纯美苹果园 TROW",
+      "kind": "论坛",
+      "region": "cn",
+      "url": "https://trow.cc/",
+      "desc": "中文圈历史最久的 TRPG 论坛之一，翻译、战报、规则讨论与资源帖非常多，尤其 COC 相关积累深厚。",
+      "note": "老帖质量高但界面偏旧，用站内搜索比翻版块快；下载资源前看清授权与是否过期。"
+    },
+    {
+      "id": "gcores-trpg",
+      "name": "机核 GCORES（跑团相关）",
+      "kind": "视频",
+      "region": "cn",
+      "url": "https://www.gcores.com/",
+      "desc": "机核有大量 TRPG 电台、跑团实况与系统介绍文章，适合通勤时听、快速建立对某个系统的印象。",
+      "note": "站内搜“跑团 / TRPG / 克苏鲁”即可；节目内容偏体验分享，规则细节仍以规则书为准。"
+    },
+    {
+      "id": "bilibili-trpg",
+      "name": "哔哩哔哩 跑团区",
+      "kind": "视频",
+      "region": "cn",
+      "url": "https://www.bilibili.com/",
+      "desc": "中文跑团实况与规则教学最大的视频来源，从新人向规则讲解到长篇战役实况都有。",
+      "note": "搜“跑团 实况 / COC 教学”更容易找到新手向内容；看实况学时注意区分房规与官方规则。"
+    },
+    {
+      "id": "zhihu-trpg",
+      "name": "知乎 跑团话题",
+      "kind": "论坛",
+      "region": "cn",
+      "url": "https://www.zhihu.com/",
+      "desc": "问答式讨论，适合查“某个系统怎么入门”“某个模组值不值得跑”这类经验性问题。",
+      "note": "答案质量参差，优先看有实战细节与引用规则书的长答案；规则原文仍以官方书为准。"
+    },
+    {
+      "id": "sealdice",
+      "name": "海豹核心 SealDice",
+      "kind": "工具",
+      "region": "cn",
+      "url": "https://dice.weizaima.com/",
+      "desc": "常用的开源/免费 QQ 群骰子机器人核心，支持掷骰指令、角色卡、COC 与 D&D 判定、日志导出。",
+      "note": "国内文字团最常见的掷骰工具；自建或使用别人的实例都行，注意群规与日志留存，别把私人信息写进角色卡。"
+    },
+    {
+      "id": "ccfolia",
+      "name": "CCfolia",
+      "kind": "工具",
+      "region": "intl",
+      "url": "https://ccfolia.com/",
+      "desc": "日本流行的浏览器跑团平台：房间、角色差分图、骰子演出与文字/语音跑团一体，免费即可用。",
+      "note": "日系团与中文团都用得多，界面偏日文但可调语言；房间网址不要公开发布给无关人员。"
+    },
+    {
+      "id": "foundryvtt",
+      "name": "Foundry Virtual Tabletop",
+      "kind": "工具",
+      "region": "intl",
+      "url": "https://foundryvtt.com/",
+      "desc": "买断制虚拟桌面，地图、token、自动化判定与模组生态最强，可自建服务器或用托管服务。",
+      "note": "学习曲线较陡，适合长期团；官方系统包与规则自动化做得好，但需要一台常开的机器或付费托管。"
+    },
+    {
+      "id": "roll20",
+      "name": "Roll20",
+      "kind": "工具",
+      "region": "intl",
+      "url": "https://roll20.net/",
+      "desc": "浏览器即用的老牌虚拟桌面，免费档就能开地图、token 与骰子，找野团最方便。",
+      "note": "免费档功能有限（动态光源、部分自动化要付费），短团够用；公开招募房间里注意筛选靠谱的团。"
+    },
+    {
+      "id": "chaosium-wiki",
+      "name": "Chaosium 官方 CoC Wiki",
+      "kind": "数据库",
+      "region": "intl",
+      "url": "https://cthulhuwiki.chaosium.com/store/",
+      "desc": "官方维护的 COC 维基，商店页列出全部在售产品、SKU 与价格，产品页里有内容简介。",
+      "note": "核对“某个剧本收录在哪本书里”“官方定价多少”最快；以官网商店页与产品页为准。"
+    },
+    {
+      "id": "chaosium-community",
+      "name": "Chaosium 官方论坛与 Discord",
+      "kind": "Discord",
+      "region": "intl",
+      "url": "https://www.chaosium.com/discord-and-forums/",
+      "desc": "Chaosium 官方社区入口，官方公告、规则问答与跑团招募都在这里，Discord 上有专门的找团频道。",
+      "note": "有反爬防护，需浏览器访问；英文交流为主，官方人员会回规则问题，问之前先搜历史帖。"
+    },
+    {
+      "id": "drivethrurpg",
+      "name": "DriveThruRPG",
+      "kind": "工具",
+      "region": "intl",
+      "url": "https://www.drivethrurpg.com/",
+      "desc": "最大的 TRPG 电子版商店，官方产品与独立/社区出版（如 Miskatonic Repository）都在上面，常有免费与打折。",
+      "note": "有反爬防护，需浏览器访问；买前看评论区与“是否需要其他书才能跑”，打折季折扣很大。"
+    },
+    {
+      "id": "dmsguild",
+      "name": "DMs Guild",
+      "kind": "工具",
+      "region": "intl",
+      "url": "https://www.dmsguild.com/",
+      "desc": "D&D 官方授权的社区出版平台，海量独立冒险、职业与怪物，免费与低价作品很多。",
+      "note": "内容质量差异极大，看评分与试读；社区作品与官方规则书不是一回事，注意区分。"
+    },
+    {
+      "id": "itchio",
+      "name": "itch.io（TRPG 分区）",
+      "kind": "工具",
+      "region": "intl",
+      "url": "https://itch.io/",
+      "desc": "独立 TRPG 与实验性系统的聚集地，很多官方免费剧本（含 COC 部分免费发放物）也放在这里。",
+      "note": "有反爬防护，需浏览器访问；大量作品可自定价格，0 元也能下载，拿到后仍要遵守作者授权。"
+    },
+    {
+      "id": "reddit-rpg",
+      "name": "Reddit r/rpg",
+      "kind": "论坛",
+      "region": "intl",
+      "url": "https://www.reddit.com/r/rpg/",
+      "desc": "英文跑团综合讨论区，系统推荐、主持技巧、桌边问题的问答量极大，搜历史帖能解决大部分新手问题。",
+      "note": "有反爬防护，需浏览器访问；提问前先搜，重复问题会被直接无视；看回答注意区分系统。"
+    },
+    {
+      "id": "reddit-coc",
+      "name": "Reddit r/callofcthulhu",
+      "kind": "论坛",
+      "region": "intl",
+      "url": "https://www.reddit.com/r/callofcthulhu/",
+      "desc": "COC 专属社区，剧本讨论、道具素材、战报与规则问答都很集中，是英文 COC 玩家最活跃的地方。",
+      "note": "有反爬防护，需浏览器访问；搜“Keeper tips”“scenario recommendations”类关键词能找到高质量长帖。"
+    },
+    {
+      "id": "enworld",
+      "name": "EN World",
+      "kind": "论坛",
+      "region": "intl",
+      "url": "https://www.enworld.org/",
+      "desc": "老牌 TRPG 新闻与论坛站，D&D 相关新闻、评测与社区讨论量大，也有其他系统的板块。",
+      "note": "新闻更新快，适合跟进官方公告与产品动态；论坛讨论风格偏老派但信息密度高。"
+    },
+    {
+      "id": "rpg-stackexchange",
+      "name": "RPG Stack Exchange",
+      "kind": "论坛",
+      "region": "intl",
+      "url": "https://rpg.stackexchange.com/",
+      "desc": "问答型站点，规则问题回答讲究引用与出处，适合查“某条规则到底怎么算”这类具体问题。",
+      "note": "有反爬防护，需浏览器访问；提问必须具体并说明系统与版本，否则会被关帖；答案引用规则书页码，可靠度高。"
+    },
+    {
+      "id": "bo3-forum",
+      "name": "三局两胜 TRPG 玩家社区（BO3 论坛）",
+      "kind": "论坛",
+      "region": "cn",
+      "url": "https://forum.bo3studio.com/",
+      "desc": "《三角机构》中文发行方三局两胜（BO3 Studio）的官方玩家论坛（Flarum），有中文入门指南、民间 ARC 扩展辑录与联动扩展内测公告。",
+      "note": "想吃透三角机构中文资料就翻这里：入门帖 /d/38、ARC 扩展辑录 /d/85、庄家优势内测 /d/87。它是 Flarum 而不是 Discourse，接口是 /api/discussions（JSON:API），别用 /latest.json；实测 200，可实时抓。"
+    },
+    {
+      "id": "bo3-studio",
+      "name": "三局两胜 BO3 Studio（官网）",
+      "kind": "新闻",
+      "region": "cn",
+      "url": "https://www.bo3studio.com/",
+      "desc": "国内 TRPG 引进/出版方官网，代理《三角机构》等作品，发布中文版众筹、印刷与发货进度。",
+      "note": "中文版进度以这里和官方淘宝店（shop59849519.taobao.com）为准；/dlcenter/ 有免费电子内容。官网 200 可抓正文，但进度更新以论坛/公告为准，别把旧公告当新消息。"
+    },
+    {
+      "id": "dicecho-forum",
+      "name": "骰子国度 Dicecho·讨论区",
+      "kind": "论坛",
+      "region": "cn",
+      "url": "https://www.dicecho.com/forum",
+      "desc": "模组库之外的社区讨论区，有开团招人、模组评价、规则提问，中文圈活跃度最高的跑团社区之一。",
+      "note": "找团/招人看这里比看模组页快；站点 crawl-delay 5 秒，自动抓取要限速，别高频请求。"
+    },
+    {
+      "id": "coc-cn-wiki",
+      "name": "COC 中文维基（chaosium.link 短链）",
+      "kind": "数据库",
+      "region": "cn",
+      "url": "https://chaosium.link/cocdoorwiki",
+      "desc": "COC 规则中译与条目整理的历史资料站，规则细节（技能、武器表、法术）查不到英文原书时常用。",
+      "note": "链接是社区短链，指向的站点对自动抓取返回 403（Cloudflare），仅作链接/浏览器访问；内容年久，规则判定以 7 版官方书为准。"
+    },
+    {
+      "id": "xiaoyuzhou-trpg",
+      "name": "小宇宙（中文播客平台·跑团节目）",
+      "kind": "播客",
+      "region": "cn",
+      "url": "https://www.xiaoyuzhoufm.com/",
+      "desc": "中文播客主平台，站内能搜到多档跑团/规则讲解/战报类节目，通勤听规则很实用。",
+      "note": "平台首页能抓，但单集内容要 App 内播放；没有公开的单档跑团节目索引接口，别声称能按节目实时拉更。"
+    },
+    {
+      "id": "xiaohongshu-trpg",
+      "name": "小红书（跑团图文/入坑笔记）",
+      "kind": "社群",
+      "region": "cn",
+      "url": "https://www.xiaohongshu.com/",
+      "desc": "大量「跑团入坑指南」「车卡模板」「面团照片」类图文笔记，适合给新手看视觉化入门内容。",
+      "note": "根页实测 200，但笔记内容页需要登录与风控校验，自动抓取基本失败，仅作链接；只建议用户去 App 内搜关键词，不要尝试抓 JSON。"
+    },
+    {
+      "id": "reddit-thetriangleagency",
+      "name": "Reddit r/TheTriangleAgency",
+      "kind": "论坛",
+      "region": "intl",
+      "url": "https://www.reddit.com/r/TheTriangleAgency/",
+      "desc": "《三角机构》英文主 subreddit，讨论规则判读、任务创意、玩家自制的异常/ARC。",
+      "note": "注意拼写是 r/TheTriangleAgency，不是 r/TriangleAgency（后者不是该社区）。Reddit 全站对自动抓取失败（DNS/防盗链），仅作链接/浏览器访问，不要编造 JSON 接口。"
+    },
+    {
+      "id": "reddit-dnd",
+      "name": "Reddit r/DnD",
+      "kind": "论坛",
+      "region": "intl",
+      "url": "https://www.reddit.com/r/DnD/",
+      "desc": "最大的英文 D&D 社区，偏角色二创、桌面照片与故事分享，规则问答多去 r/DMAcademy。",
+      "note": "自动抓取受限（同 Reddit 全站），仅作链接；想看规则讨论不如用 EN World 或 RPG StackExchange（有稳定接口）。"
+    },
+    {
+      "id": "rpggeek",
+      "name": "RPGGeek",
+      "kind": "数据库",
+      "region": "intl",
+      "url": "https://rpggeek.com/",
+      "desc": "BoardGameGeek 系的 TRPG 数据库：按系统收录版本、模组、评分与玩家评论，查「这书有几个版本」很好用。",
+      "note": "域名对本机不可达（超时，与 BGG 同源风控），仅作链接/浏览器访问；不要写死价格或版本号，BGG 系数据靠用户维护。"
+    },
+    {
+      "id": "rpg-net",
+      "name": "RPG.net",
+      "kind": "论坛",
+      "region": "intl",
+      "url": "https://www.rpg.net/",
+      "desc": "英文老牌 TRPG 论坛与评测站，Tabletop Roleplaying Open 版块讨论质量高，新系统常有 Let's Read 长帖。",
+      "note": "Cloudflare 403，自动抓取受限，仅作链接/浏览器访问；但站内帖子质量高，遇上想深读的系统值得给链接。"
+    },
+    {
+      "id": "bgg",
+      "name": "BoardGameGeek",
+      "kind": "数据库",
+      "region": "intl",
+      "url": "https://boardgamegeek.com/",
+      "desc": "桌游/跑团盒装产品的最大数据库与二手市场参考，查一款盒装是否绝版、大致行情很有用。",
+      "note": "403（Cloudflare），自动抓取受限，仅作链接；价格是二手/市场参考，不能当官方定价报给用户。"
+    },
+    {
+      "id": "sly-flourish",
+      "name": "Sly Flourish（Mike Shea）",
+      "kind": "博客",
+      "region": "intl",
+      "url": "https://slyflourish.com/",
+      "desc": "英文最实用的 GM 技巧博客之一，大量「怎么准备一局」「怎么 improvise」的具体方法，D&D 向但可迁移到任何系统。",
+      "note": "实测 200 可抓正文，是少数能机器读的高质量 GM 博客；内容偏 5e，引用时说明系统语境。"
+    },
+    {
+      "id": "glass-cannon",
+      "name": "The Glass Cannon Network",
+      "kind": "播客",
+      "region": "intl",
+      "url": "https://glasscannonnetwork.com/",
+      "desc": "英文知名 actual play 播客网络（Pathfinder 起家，也有其他系统），听「真桌怎么跑」比读规则直观。",
+      "note": "实测 200；播客单集在站内/播客平台，抓正文可以但别抓音频；actual play 的规则处理≠官方规则，别当判定依据引用。"
+    },
+    {
+      "id": "hauntedtable-itch",
+      "name": "Haunted Table 的 itch.io 页面",
+      "kind": "社群",
+      "region": "intl",
+      "url": "https://hauntedtable.itch.io/",
+      "desc": "《三角机构》官方 itch.io 店，官方明确说官网 resources 页的免费材料在 itch 也全部免费下载，另有社区内容合集。",
+      "note": "itch.io 对自动抓取失败（域名/防盗链），仅作链接/浏览器访问；回答「免费材料在哪」时给 itch 链接 + 官网直链两条路。"
+    },
+    {
+      "id": "itch-ta-crossovers",
+      "name": "Triangle Agency 社区跨界内容合集（itch.io）",
+      "kind": "社群",
+      "region": "intl",
+      "url": "https://itch.io/c/6698379/community-content-crossovers",
+      "desc": "官方维护的社区跨界/补充材料合集，玩家自制的三角机构相关内容（多为免费或自定价）。",
+      "note": "itch 自动抓取失败，仅作链接；合集内价格与授权各不相同，回答时写「以各作品页为准」，别统一报免费。"
+    }
+  ]
+}
