@@ -56,7 +56,7 @@
 本插件是标准 DSH 原生插件（`package.json` 的 `dsh.bundle.patch` + `cordis.patch.yml` + `index.js` 的 `apply(ctx)`），安装方式：
 
 ```text
-plugin_manager { action: "install_bundle", target: "C:\\Users\\aorii\\Documents\\deepseek-harness\\default-workspace\\dsh-plugin-trpg" }
+plugin_manager { action: "install_bundle", target: "<你的工作目录>/dsh-plugin-trpg" }
 ```
 
 装好后 17 个 `trpg_*` 工具进工具表，同时通过 `systemPrompt.section` 注入一段中文提示（告诉模型什么场景用哪个工具、要图时生成卡片后调用 `qqbot_send_file`）。卸载用 `remove_bundle`，失败诊断看 `trpg_meta`。
